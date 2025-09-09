@@ -1,0 +1,3606 @@
+=== Bank Simulation C++ (Ported from Java) ===
+########### At time : 0 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 0]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 15 time units.
+########### At time : 1 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 0]Cashier[Remains : 0]
+########### At time : 2 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 0]Cashier[Remains : 0]
+########### At time : 3 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 0]Cashier[Remains : 0]
+########### At time : 4 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 0]Cashier[Remains : 0]
+########### At time : 5 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 0]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 6 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 10]Cashier[Remains : 0]
+########### At time : 7 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 9]Cashier[Remains : 0]
+########### At time : 8 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 8]Cashier[Remains : 0]
+########### At time : 9 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 7]Cashier[Remains : 0]
+########### At time : 10 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 6]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 11 time units.
+########### At time : 11 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 5]Cashier[Remains : 11]
+########### At time : 12 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 4]Cashier[Remains : 10]
+########### At time : 13 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 3]Cashier[Remains : 9]
+########### At time : 14 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 2]Cashier[Remains : 8]
+########### At time : 15 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 1]Cashier[Remains : 7]
+A client leaves after service.
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 14 time units.
+########### At time : 16 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 0]Cashier[Remains : 6]
+########### At time : 17 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 0]Cashier[Remains : 5]
+########### At time : 18 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 0]Cashier[Remains : 4]
+########### At time : 19 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 0]Cashier[Remains : 3]
+########### At time : 20 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 0]Cashier[Remains : 2]
+A new client arrives and is served immediately.
+Start service for 12 time units.
+########### At time : 21 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 12]Cashier[Remains : 1]
+A client leaves after service.
+########### At time : 22 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 11]Cashier[Remains : 0]
+########### At time : 23 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 10]Cashier[Remains : 0]
+########### At time : 24 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 9]Cashier[Remains : 0]
+########### At time : 25 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 8]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 16 time units.
+########### At time : 26 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 7]Cashier[Remains : 16]
+########### At time : 27 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 6]Cashier[Remains : 15]
+########### At time : 28 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 5]Cashier[Remains : 14]
+########### At time : 29 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 4]Cashier[Remains : 13]
+A client leaves after service.
+########### At time : 30 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 3]Cashier[Remains : 12]
+A new client arrives and is served immediately.
+Start service for 12 time units.
+########### At time : 31 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 2]Cashier[Remains : 11]
+########### At time : 32 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 1]Cashier[Remains : 10]
+A client leaves after service.
+########### At time : 33 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 0]Cashier[Remains : 9]
+########### At time : 34 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 0]Cashier[Remains : 8]
+########### At time : 35 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 0]Cashier[Remains : 7]
+A new client arrives and is served immediately.
+Start service for 12 time units.
+########### At time : 36 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 12]Cashier[Remains : 6]
+########### At time : 37 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 11]Cashier[Remains : 5]
+########### At time : 38 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 10]Cashier[Remains : 4]
+########### At time : 39 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 9]Cashier[Remains : 3]
+########### At time : 40 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 8]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 41 ##########
+Queue size[1] : Client[arrival : 40, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 7]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 16 time units.
+########### At time : 42 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 6]Cashier[Remains : 16]
+A client leaves after service.
+########### At time : 43 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 5]Cashier[Remains : 15]
+########### At time : 44 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 4]Cashier[Remains : 14]
+########### At time : 45 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 3]Cashier[Remains : 13]
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 46 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 20]Cashier[Remains : 2]Cashier[Remains : 12]
+########### At time : 47 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 1]Cashier[Remains : 11]
+A client leaves after service.
+########### At time : 48 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 0]Cashier[Remains : 10]
+########### At time : 49 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 0]Cashier[Remains : 9]
+########### At time : 50 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 0]Cashier[Remains : 8]
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 51 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 20]Cashier[Remains : 7]
+########### At time : 52 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 19]Cashier[Remains : 6]
+########### At time : 53 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 18]Cashier[Remains : 5]
+########### At time : 54 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 17]Cashier[Remains : 4]
+########### At time : 55 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 16]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 56 ##########
+Queue size[1] : Client[arrival : 55, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 15]Cashier[Remains : 2]
+########### At time : 57 ##########
+Queue size[1] : Client[arrival : 55, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 14]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 18 time units.
+########### At time : 58 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 13]Cashier[Remains : 18]
+########### At time : 59 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 12]Cashier[Remains : 17]
+########### At time : 60 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 11]Cashier[Remains : 16]
+A new client arrives and joins the queue.
+########### At time : 61 ##########
+Queue size[1] : Client[arrival : 60, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 10]Cashier[Remains : 15]
+########### At time : 62 ##########
+Queue size[1] : Client[arrival : 60, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 9]Cashier[Remains : 14]
+########### At time : 63 ##########
+Queue size[1] : Client[arrival : 60, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 8]Cashier[Remains : 13]
+########### At time : 64 ##########
+Queue size[1] : Client[arrival : 60, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 7]Cashier[Remains : 12]
+########### At time : 65 ##########
+Queue size[1] : Client[arrival : 60, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 6]Cashier[Remains : 11]
+A client leaves after service.
+Start service for 19 time units.
+A new client arrives and joins the queue.
+########### At time : 66 ##########
+Queue size[1] : Client[arrival : 65, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 5]Cashier[Remains : 10]
+########### At time : 67 ##########
+Queue size[1] : Client[arrival : 65, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 4]Cashier[Remains : 9]
+########### At time : 68 ##########
+Queue size[1] : Client[arrival : 65, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 3]Cashier[Remains : 8]
+########### At time : 69 ##########
+Queue size[1] : Client[arrival : 65, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 2]Cashier[Remains : 7]
+########### At time : 70 ##########
+Queue size[1] : Client[arrival : 65, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 1]Cashier[Remains : 6]
+A client leaves after service.
+Start service for 12 time units.
+A new client arrives and joins the queue.
+########### At time : 71 ##########
+Queue size[1] : Client[arrival : 70, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 12]Cashier[Remains : 5]
+########### At time : 72 ##########
+Queue size[1] : Client[arrival : 70, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 11]Cashier[Remains : 4]
+########### At time : 73 ##########
+Queue size[1] : Client[arrival : 70, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 10]Cashier[Remains : 3]
+########### At time : 74 ##########
+Queue size[1] : Client[arrival : 70, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 9]Cashier[Remains : 2]
+########### At time : 75 ##########
+Queue size[1] : Client[arrival : 70, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 8]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 12 time units.
+A new client arrives and joins the queue.
+########### At time : 76 ##########
+Queue size[1] : Client[arrival : 75, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 7]Cashier[Remains : 12]
+########### At time : 77 ##########
+Queue size[1] : Client[arrival : 75, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 6]Cashier[Remains : 11]
+########### At time : 78 ##########
+Queue size[1] : Client[arrival : 75, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 5]Cashier[Remains : 10]
+########### At time : 79 ##########
+Queue size[1] : Client[arrival : 75, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 4]Cashier[Remains : 9]
+########### At time : 80 ##########
+Queue size[1] : Client[arrival : 75, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 3]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 81 ##########
+Queue size[2] : Client[arrival : 75, patience time : 2, Operation : Transfer]-->Client[arrival : 80, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 2]Cashier[Remains : 7]
+########### At time : 82 ##########
+Queue size[2] : Client[arrival : 75, patience time : 1, Operation : Transfer]-->Client[arrival : 80, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 1]Cashier[Remains : 6]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 83 ##########
+Queue size[1] : Client[arrival : 80, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 12]Cashier[Remains : 5]
+########### At time : 84 ##########
+Queue size[1] : Client[arrival : 80, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 11]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 10 time units.
+########### At time : 85 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 10]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 86 ##########
+Queue size[1] : Client[arrival : 85, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 9]Cashier[Remains : 2]
+########### At time : 87 ##########
+Queue size[1] : Client[arrival : 85, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 8]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 14 time units.
+########### At time : 88 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 7]Cashier[Remains : 14]
+########### At time : 89 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 6]Cashier[Remains : 13]
+########### At time : 90 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 5]Cashier[Remains : 12]
+A new client arrives and joins the queue.
+########### At time : 91 ##########
+Queue size[1] : Client[arrival : 90, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 4]Cashier[Remains : 11]
+########### At time : 92 ##########
+Queue size[1] : Client[arrival : 90, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 3]Cashier[Remains : 10]
+########### At time : 93 ##########
+Queue size[1] : Client[arrival : 90, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 2]Cashier[Remains : 9]
+########### At time : 94 ##########
+Queue size[1] : Client[arrival : 90, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 1]Cashier[Remains : 8]
+A client leaves after service.
+Start service for 15 time units.
+A client leaves after service.
+########### At time : 95 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 0]Cashier[Remains : 7]
+A new client arrives and is served immediately.
+Start service for 13 time units.
+########### At time : 96 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 13]Cashier[Remains : 6]
+########### At time : 97 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 12]Cashier[Remains : 5]
+########### At time : 98 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 11]Cashier[Remains : 4]
+########### At time : 99 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 10]Cashier[Remains : 3]
+########### At time : 100 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 9]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 101 ##########
+Queue size[1] : Priority Client[arrival : 100, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 8]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 19 time units.
+########### At time : 102 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 7]Cashier[Remains : 19]
+########### At time : 103 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 6]Cashier[Remains : 18]
+########### At time : 104 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 5]Cashier[Remains : 17]
+########### At time : 105 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 4]Cashier[Remains : 16]
+A new client arrives and joins the queue.
+########### At time : 106 ##########
+Queue size[1] : Client[arrival : 105, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 3]Cashier[Remains : 15]
+########### At time : 107 ##########
+Queue size[1] : Client[arrival : 105, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 2]Cashier[Remains : 14]
+########### At time : 108 ##########
+Queue size[1] : Client[arrival : 105, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 1]Cashier[Remains : 13]
+A client leaves after service.
+Start service for 14 time units.
+########### At time : 109 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 14]Cashier[Remains : 12]
+A client leaves after service.
+########### At time : 110 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 13]Cashier[Remains : 11]
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 111 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 12]Cashier[Remains : 10]
+########### At time : 112 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 11]Cashier[Remains : 9]
+########### At time : 113 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 10]Cashier[Remains : 8]
+########### At time : 114 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 9]Cashier[Remains : 7]
+########### At time : 115 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 8]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 116 ##########
+Queue size[1] : Client[arrival : 115, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 7]Cashier[Remains : 5]
+########### At time : 117 ##########
+Queue size[1] : Client[arrival : 115, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 6]Cashier[Remains : 4]
+########### At time : 118 ##########
+Queue size[1] : Client[arrival : 115, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 5]Cashier[Remains : 3]
+########### At time : 119 ##########
+Queue size[1] : Client[arrival : 115, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 4]Cashier[Remains : 2]
+########### At time : 120 ##########
+Queue size[1] : Client[arrival : 115, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 3]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 20 time units.
+A new client arrives and joins the queue.
+########### At time : 121 ##########
+Queue size[1] : Client[arrival : 120, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 2]Cashier[Remains : 20]
+########### At time : 122 ##########
+Queue size[1] : Client[arrival : 120, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 1]Cashier[Remains : 19]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 123 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 15]Cashier[Remains : 18]
+########### At time : 124 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 14]Cashier[Remains : 17]
+########### At time : 125 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 13]Cashier[Remains : 16]
+A new client arrives and joins the queue.
+########### At time : 126 ##########
+Queue size[1] : Client[arrival : 125, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 12]Cashier[Remains : 15]
+########### At time : 127 ##########
+Queue size[1] : Client[arrival : 125, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 11]Cashier[Remains : 14]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 128 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 10]Cashier[Remains : 13]
+########### At time : 129 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 9]Cashier[Remains : 12]
+########### At time : 130 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 8]Cashier[Remains : 11]
+A new client arrives and joins the queue.
+########### At time : 131 ##########
+Queue size[1] : Client[arrival : 130, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 7]Cashier[Remains : 10]
+########### At time : 132 ##########
+Queue size[1] : Client[arrival : 130, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 6]Cashier[Remains : 9]
+########### At time : 133 ##########
+Queue size[1] : Client[arrival : 130, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 5]Cashier[Remains : 8]
+########### At time : 134 ##########
+Queue size[1] : Client[arrival : 130, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 4]Cashier[Remains : 7]
+########### At time : 135 ##########
+Queue size[1] : Client[arrival : 130, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 3]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 136 ##########
+Queue size[2] : Client[arrival : 130, patience time : 2, Operation : Withdraw]-->Priority Client[arrival : 135, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 2]Cashier[Remains : 5]
+########### At time : 137 ##########
+Queue size[2] : Client[arrival : 130, patience time : 1, Operation : Withdraw]-->Priority Client[arrival : 135, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 14 time units.
+########### At time : 138 ##########
+Queue size[1] : Client[arrival : 130, patience time : 0, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 14]Cashier[Remains : 3]
+########### At time : 139 ##########
+Queue size[1] : Client[arrival : 130, patience time : 0, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 13]Cashier[Remains : 2]
+########### At time : 140 ##########
+Queue size[1] : Client[arrival : 130, patience time : 0, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 12]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 18 time units.
+A new client arrives and joins the queue.
+########### At time : 141 ##########
+Queue size[1] : Priority Client[arrival : 140, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 11]Cashier[Remains : 18]
+########### At time : 142 ##########
+Queue size[1] : Priority Client[arrival : 140, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 10]Cashier[Remains : 17]
+A client leaves after service.
+Start service for 10 time units.
+########### At time : 143 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 9]Cashier[Remains : 16]
+########### At time : 144 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 8]Cashier[Remains : 15]
+########### At time : 145 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 7]Cashier[Remains : 14]
+A new client arrives and joins the queue.
+########### At time : 146 ##########
+Queue size[1] : Client[arrival : 145, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 6]Cashier[Remains : 13]
+########### At time : 147 ##########
+Queue size[1] : Client[arrival : 145, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 5]Cashier[Remains : 12]
+########### At time : 148 ##########
+Queue size[1] : Client[arrival : 145, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 4]Cashier[Remains : 11]
+########### At time : 149 ##########
+Queue size[1] : Client[arrival : 145, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 3]Cashier[Remains : 10]
+########### At time : 150 ##########
+Queue size[1] : Client[arrival : 145, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 2]Cashier[Remains : 9]
+A new client arrives and joins the queue.
+########### At time : 151 ##########
+Queue size[2] : Client[arrival : 145, patience time : 2, Operation : Consultation]-->Client[arrival : 150, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 1]Cashier[Remains : 8]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 152 ##########
+Queue size[1] : Client[arrival : 150, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 11]Cashier[Remains : 7]
+A client leaves after service.
+Start service for 13 time units.
+########### At time : 153 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 10]Cashier[Remains : 6]
+########### At time : 154 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 9]Cashier[Remains : 5]
+########### At time : 155 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 8]Cashier[Remains : 4]
+A new client arrives and joins the queue.
+########### At time : 156 ##########
+Queue size[1] : Client[arrival : 155, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 7]Cashier[Remains : 3]
+########### At time : 157 ##########
+Queue size[1] : Client[arrival : 155, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 6]Cashier[Remains : 2]
+########### At time : 158 ##########
+Queue size[1] : Client[arrival : 155, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 5]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 19 time units.
+########### At time : 159 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 4]Cashier[Remains : 19]
+########### At time : 160 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 3]Cashier[Remains : 18]
+A new client arrives and joins the queue.
+########### At time : 161 ##########
+Queue size[1] : Client[arrival : 160, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 2]Cashier[Remains : 17]
+########### At time : 162 ##########
+Queue size[1] : Client[arrival : 160, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 1]Cashier[Remains : 16]
+A client leaves after service.
+Start service for 13 time units.
+########### At time : 163 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 13]Cashier[Remains : 15]
+########### At time : 164 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 12]Cashier[Remains : 14]
+########### At time : 165 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 11]Cashier[Remains : 13]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 19 time units.
+########### At time : 166 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 10]Cashier[Remains : 12]
+########### At time : 167 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 9]Cashier[Remains : 11]
+########### At time : 168 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 8]Cashier[Remains : 10]
+########### At time : 169 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 7]Cashier[Remains : 9]
+########### At time : 170 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 6]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 171 ##########
+Queue size[1] : Client[arrival : 170, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 5]Cashier[Remains : 7]
+########### At time : 172 ##########
+Queue size[1] : Client[arrival : 170, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 4]Cashier[Remains : 6]
+########### At time : 173 ##########
+Queue size[1] : Client[arrival : 170, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 3]Cashier[Remains : 5]
+########### At time : 174 ##########
+Queue size[1] : Client[arrival : 170, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 2]Cashier[Remains : 4]
+########### At time : 175 ##########
+Queue size[1] : Client[arrival : 170, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 1]Cashier[Remains : 3]
+A client leaves after service.
+Start service for 10 time units.
+A new client arrives and joins the queue.
+########### At time : 176 ##########
+Queue size[1] : Client[arrival : 175, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 10]Cashier[Remains : 2]
+########### At time : 177 ##########
+Queue size[1] : Client[arrival : 175, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 9]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 178 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 8]Cashier[Remains : 15]
+########### At time : 179 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 7]Cashier[Remains : 14]
+########### At time : 180 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 6]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 181 ##########
+Queue size[1] : Client[arrival : 180, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 5]Cashier[Remains : 12]
+########### At time : 182 ##########
+Queue size[1] : Client[arrival : 180, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 4]Cashier[Remains : 11]
+########### At time : 183 ##########
+Queue size[1] : Client[arrival : 180, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 3]Cashier[Remains : 10]
+########### At time : 184 ##########
+Queue size[1] : Client[arrival : 180, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 2]Cashier[Remains : 9]
+A client leaves after service.
+Start service for 16 time units.
+########### At time : 185 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 1]Cashier[Remains : 8]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 11 time units.
+########### At time : 186 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 11]Cashier[Remains : 7]
+########### At time : 187 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 10]Cashier[Remains : 6]
+########### At time : 188 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 9]Cashier[Remains : 5]
+########### At time : 189 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 8]Cashier[Remains : 4]
+########### At time : 190 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 7]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 191 ##########
+Queue size[1] : Client[arrival : 190, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 6]Cashier[Remains : 2]
+########### At time : 192 ##########
+Queue size[1] : Client[arrival : 190, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 5]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 193 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 4]Cashier[Remains : 17]
+########### At time : 194 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 3]Cashier[Remains : 16]
+########### At time : 195 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 2]Cashier[Remains : 15]
+A new client arrives and joins the queue.
+########### At time : 196 ##########
+Queue size[1] : Client[arrival : 195, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 1]Cashier[Remains : 14]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 197 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 15]Cashier[Remains : 13]
+########### At time : 198 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 14]Cashier[Remains : 12]
+########### At time : 199 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 13]Cashier[Remains : 11]
+########### At time : 200 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 12]Cashier[Remains : 10]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 201 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 20]Cashier[Remains : 11]Cashier[Remains : 9]
+########### At time : 202 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 10]Cashier[Remains : 8]
+########### At time : 203 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 9]Cashier[Remains : 7]
+########### At time : 204 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 8]Cashier[Remains : 6]
+########### At time : 205 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 7]Cashier[Remains : 5]
+A new client arrives and joins the queue.
+########### At time : 206 ##########
+Queue size[1] : Client[arrival : 205, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 6]Cashier[Remains : 4]
+########### At time : 207 ##########
+Queue size[1] : Client[arrival : 205, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 5]Cashier[Remains : 3]
+########### At time : 208 ##########
+Queue size[1] : Client[arrival : 205, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 4]Cashier[Remains : 2]
+########### At time : 209 ##########
+Queue size[1] : Client[arrival : 205, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 3]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 14 time units.
+########### At time : 210 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 2]Cashier[Remains : 14]
+A new client arrives and joins the queue.
+########### At time : 211 ##########
+Queue size[1] : Client[arrival : 210, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 1]Cashier[Remains : 13]
+A client leaves after service.
+Start service for 13 time units.
+########### At time : 212 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 13]Cashier[Remains : 12]
+########### At time : 213 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 12]Cashier[Remains : 11]
+########### At time : 214 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 11]Cashier[Remains : 10]
+########### At time : 215 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 10]Cashier[Remains : 9]
+A new client arrives and joins the queue.
+########### At time : 216 ##########
+Queue size[1] : Client[arrival : 215, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 9]Cashier[Remains : 8]
+########### At time : 217 ##########
+Queue size[1] : Client[arrival : 215, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 8]Cashier[Remains : 7]
+########### At time : 218 ##########
+Queue size[1] : Client[arrival : 215, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 7]Cashier[Remains : 6]
+########### At time : 219 ##########
+Queue size[1] : Client[arrival : 215, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 6]Cashier[Remains : 5]
+########### At time : 220 ##########
+Queue size[1] : Client[arrival : 215, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 5]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 15 time units.
+A new client arrives and joins the queue.
+########### At time : 221 ##########
+Queue size[1] : Client[arrival : 220, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 4]Cashier[Remains : 3]
+########### At time : 222 ##########
+Queue size[1] : Client[arrival : 220, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 3]Cashier[Remains : 2]
+########### At time : 223 ##########
+Queue size[1] : Client[arrival : 220, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 2]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 224 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 1]Cashier[Remains : 11]
+A client leaves after service.
+########### At time : 225 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 0]Cashier[Remains : 10]
+A new client arrives and is served immediately.
+Start service for 14 time units.
+########### At time : 226 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 14]Cashier[Remains : 9]
+########### At time : 227 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 13]Cashier[Remains : 8]
+########### At time : 228 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 12]Cashier[Remains : 7]
+########### At time : 229 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 11]Cashier[Remains : 6]
+########### At time : 230 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 10]Cashier[Remains : 5]
+A new client arrives and joins the queue.
+########### At time : 231 ##########
+Queue size[1] : Client[arrival : 230, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 9]Cashier[Remains : 4]
+########### At time : 232 ##########
+Queue size[1] : Client[arrival : 230, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 8]Cashier[Remains : 3]
+########### At time : 233 ##########
+Queue size[1] : Client[arrival : 230, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 7]Cashier[Remains : 2]
+########### At time : 234 ##########
+Queue size[1] : Client[arrival : 230, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 6]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 235 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 5]Cashier[Remains : 15]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 11 time units.
+########### At time : 236 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 4]Cashier[Remains : 14]
+########### At time : 237 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 3]Cashier[Remains : 13]
+########### At time : 238 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 2]Cashier[Remains : 12]
+########### At time : 239 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 1]Cashier[Remains : 11]
+A client leaves after service.
+########### At time : 240 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 0]Cashier[Remains : 10]
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 241 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 17]Cashier[Remains : 9]
+########### At time : 242 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 16]Cashier[Remains : 8]
+########### At time : 243 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 15]Cashier[Remains : 7]
+########### At time : 244 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 14]Cashier[Remains : 6]
+########### At time : 245 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 13]Cashier[Remains : 5]
+A new client arrives and joins the queue.
+########### At time : 246 ##########
+Queue size[1] : Client[arrival : 245, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 12]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 247 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 11]Cashier[Remains : 3]
+########### At time : 248 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 10]Cashier[Remains : 2]
+########### At time : 249 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 9]Cashier[Remains : 1]
+A client leaves after service.
+########### At time : 250 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 8]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 18 time units.
+########### At time : 251 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 7]Cashier[Remains : 18]
+########### At time : 252 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 6]Cashier[Remains : 17]
+########### At time : 253 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 5]Cashier[Remains : 16]
+########### At time : 254 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 4]Cashier[Remains : 15]
+########### At time : 255 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 3]Cashier[Remains : 14]
+A new client arrives and joins the queue.
+########### At time : 256 ##########
+Queue size[1] : Client[arrival : 255, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 2]Cashier[Remains : 13]
+########### At time : 257 ##########
+Queue size[1] : Client[arrival : 255, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 1]Cashier[Remains : 12]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 258 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 12]Cashier[Remains : 11]
+A client leaves after service.
+########### At time : 259 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 11]Cashier[Remains : 10]
+########### At time : 260 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 10]Cashier[Remains : 9]
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 261 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 9]Cashier[Remains : 8]
+########### At time : 262 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 8]Cashier[Remains : 7]
+########### At time : 263 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 7]Cashier[Remains : 6]
+########### At time : 264 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 6]Cashier[Remains : 5]
+########### At time : 265 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 5]Cashier[Remains : 4]
+A new client arrives and joins the queue.
+########### At time : 266 ##########
+Queue size[1] : Priority Client[arrival : 265, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 4]Cashier[Remains : 3]
+########### At time : 267 ##########
+Queue size[1] : Priority Client[arrival : 265, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 3]Cashier[Remains : 2]
+########### At time : 268 ##########
+Queue size[1] : Priority Client[arrival : 265, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 2]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 14 time units.
+########### At time : 269 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 1]Cashier[Remains : 14]
+A client leaves after service.
+########### At time : 270 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 0]Cashier[Remains : 13]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 271 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 0]Cashier[Remains : 12]
+########### At time : 272 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 0]Cashier[Remains : 11]
+########### At time : 273 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 0]Cashier[Remains : 10]
+########### At time : 274 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 0]Cashier[Remains : 9]
+########### At time : 275 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 0]Cashier[Remains : 8]
+A new client arrives and is served immediately.
+Start service for 13 time units.
+########### At time : 276 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 13]Cashier[Remains : 7]
+########### At time : 277 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 12]Cashier[Remains : 6]
+########### At time : 278 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 11]Cashier[Remains : 5]
+########### At time : 279 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 10]Cashier[Remains : 4]
+########### At time : 280 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 9]Cashier[Remains : 3]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 13 time units.
+########### At time : 281 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 8]Cashier[Remains : 2]
+########### At time : 282 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 7]Cashier[Remains : 1]
+A client leaves after service.
+########### At time : 283 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 6]Cashier[Remains : 0]
+########### At time : 284 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 5]Cashier[Remains : 0]
+########### At time : 285 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 4]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 19 time units.
+########### At time : 286 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 3]Cashier[Remains : 19]
+########### At time : 287 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 2]Cashier[Remains : 18]
+########### At time : 288 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 1]Cashier[Remains : 17]
+A client leaves after service.
+########### At time : 289 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 0]Cashier[Remains : 16]
+########### At time : 290 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 0]Cashier[Remains : 15]
+A new client arrives and is served immediately.
+Start service for 11 time units.
+########### At time : 291 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 11]Cashier[Remains : 14]
+########### At time : 292 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 10]Cashier[Remains : 13]
+########### At time : 293 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 9]Cashier[Remains : 12]
+A client leaves after service.
+########### At time : 294 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 8]Cashier[Remains : 11]
+########### At time : 295 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 7]Cashier[Remains : 10]
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 296 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 20]Cashier[Remains : 6]Cashier[Remains : 9]
+########### At time : 297 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 5]Cashier[Remains : 8]
+########### At time : 298 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 4]Cashier[Remains : 7]
+########### At time : 299 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 3]Cashier[Remains : 6]
+########### At time : 300 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 2]Cashier[Remains : 5]
+A new client arrives and joins the queue.
+########### At time : 301 ##########
+Queue size[1] : Client[arrival : 300, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 16 time units.
+########### At time : 302 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 16]Cashier[Remains : 3]
+########### At time : 303 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 15]Cashier[Remains : 2]
+########### At time : 304 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 14]Cashier[Remains : 1]
+A client leaves after service.
+########### At time : 305 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 13]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 18 time units.
+########### At time : 306 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 12]Cashier[Remains : 18]
+########### At time : 307 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 11]Cashier[Remains : 17]
+########### At time : 308 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 10]Cashier[Remains : 16]
+########### At time : 309 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 9]Cashier[Remains : 15]
+########### At time : 310 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 8]Cashier[Remains : 14]
+A new client arrives and joins the queue.
+########### At time : 311 ##########
+Queue size[1] : Client[arrival : 310, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 7]Cashier[Remains : 13]
+########### At time : 312 ##########
+Queue size[1] : Client[arrival : 310, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 6]Cashier[Remains : 12]
+########### At time : 313 ##########
+Queue size[1] : Client[arrival : 310, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 5]Cashier[Remains : 11]
+########### At time : 314 ##########
+Queue size[1] : Client[arrival : 310, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 4]Cashier[Remains : 10]
+########### At time : 315 ##########
+Queue size[1] : Client[arrival : 310, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 3]Cashier[Remains : 9]
+A client leaves after service.
+Start service for 16 time units.
+A new client arrives and joins the queue.
+########### At time : 316 ##########
+Queue size[1] : Priority Client[arrival : 315, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 2]Cashier[Remains : 8]
+########### At time : 317 ##########
+Queue size[1] : Priority Client[arrival : 315, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 1]Cashier[Remains : 7]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 318 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 20]Cashier[Remains : 6]
+########### At time : 319 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 19]Cashier[Remains : 5]
+########### At time : 320 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 18]Cashier[Remains : 4]
+A new client arrives and joins the queue.
+########### At time : 321 ##########
+Queue size[1] : Client[arrival : 320, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 17]Cashier[Remains : 3]
+########### At time : 322 ##########
+Queue size[1] : Client[arrival : 320, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 16]Cashier[Remains : 2]
+########### At time : 323 ##########
+Queue size[1] : Client[arrival : 320, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 15]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 19 time units.
+########### At time : 324 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 14]Cashier[Remains : 19]
+########### At time : 325 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 13]Cashier[Remains : 18]
+A new client arrives and joins the queue.
+########### At time : 326 ##########
+Queue size[1] : Client[arrival : 325, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 12]Cashier[Remains : 17]
+########### At time : 327 ##########
+Queue size[1] : Client[arrival : 325, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 11]Cashier[Remains : 16]
+########### At time : 328 ##########
+Queue size[1] : Client[arrival : 325, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 10]Cashier[Remains : 15]
+########### At time : 329 ##########
+Queue size[1] : Client[arrival : 325, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 9]Cashier[Remains : 14]
+########### At time : 330 ##########
+Queue size[1] : Client[arrival : 325, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 8]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 331 ##########
+Queue size[2] : Client[arrival : 325, patience time : 2, Operation : Withdraw]-->Client[arrival : 330, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 7]Cashier[Remains : 12]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 332 ##########
+Queue size[1] : Client[arrival : 330, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 6]Cashier[Remains : 11]
+########### At time : 333 ##########
+Queue size[1] : Client[arrival : 330, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 5]Cashier[Remains : 10]
+########### At time : 334 ##########
+Queue size[1] : Client[arrival : 330, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 4]Cashier[Remains : 9]
+########### At time : 335 ##########
+Queue size[1] : Client[arrival : 330, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 3]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 336 ##########
+Queue size[2] : Client[arrival : 330, patience time : 2, Operation : Consultation]-->Client[arrival : 335, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 2]Cashier[Remains : 7]
+########### At time : 337 ##########
+Queue size[2] : Client[arrival : 330, patience time : 1, Operation : Consultation]-->Client[arrival : 335, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 1]Cashier[Remains : 6]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 338 ##########
+Queue size[1] : Client[arrival : 335, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 11]Cashier[Remains : 5]
+########### At time : 339 ##########
+Queue size[1] : Client[arrival : 335, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 10]Cashier[Remains : 4]
+########### At time : 340 ##########
+Queue size[1] : Client[arrival : 335, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 9]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 341 ##########
+Queue size[2] : Client[arrival : 335, patience time : 2, Operation : Transfer]-->Client[arrival : 340, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 8]Cashier[Remains : 2]
+########### At time : 342 ##########
+Queue size[2] : Client[arrival : 335, patience time : 1, Operation : Transfer]-->Client[arrival : 340, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 7]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 343 ##########
+Queue size[1] : Client[arrival : 340, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 6]Cashier[Remains : 20]
+########### At time : 344 ##########
+Queue size[1] : Client[arrival : 340, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 5]Cashier[Remains : 19]
+########### At time : 345 ##########
+Queue size[1] : Client[arrival : 340, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 4]Cashier[Remains : 18]
+A new client arrives and joins the queue.
+########### At time : 346 ##########
+Queue size[2] : Client[arrival : 340, patience time : 2, Operation : Transfer]-->Client[arrival : 345, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 3]Cashier[Remains : 17]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 347 ##########
+Queue size[1] : Client[arrival : 345, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 2]Cashier[Remains : 16]
+########### At time : 348 ##########
+Queue size[1] : Client[arrival : 345, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 1]Cashier[Remains : 15]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 349 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 11]Cashier[Remains : 14]
+########### At time : 350 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 10]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 351 ##########
+Queue size[1] : Priority Client[arrival : 350, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 9]Cashier[Remains : 12]
+########### At time : 352 ##########
+Queue size[1] : Priority Client[arrival : 350, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 8]Cashier[Remains : 11]
+########### At time : 353 ##########
+Queue size[1] : Priority Client[arrival : 350, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 7]Cashier[Remains : 10]
+########### At time : 354 ##########
+Queue size[1] : Priority Client[arrival : 350, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 6]Cashier[Remains : 9]
+########### At time : 355 ##########
+Queue size[1] : Priority Client[arrival : 350, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 5]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 356 ##########
+Queue size[2] : Priority Client[arrival : 350, patience time : 2, Operation : Withdraw]-->Client[arrival : 355, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 4]Cashier[Remains : 7]
+########### At time : 357 ##########
+Queue size[2] : Priority Client[arrival : 350, patience time : 1, Operation : Withdraw]-->Client[arrival : 355, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 3]Cashier[Remains : 6]
+########### At time : 358 ##########
+Queue size[2] : Priority Client[arrival : 350, patience time : 0, Operation : Withdraw]-->Client[arrival : 355, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 2]Cashier[Remains : 5]
+########### At time : 359 ##########
+Queue size[2] : Priority Client[arrival : 350, patience time : 0, Operation : Withdraw]-->Client[arrival : 355, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 360 ##########
+Queue size[1] : Client[arrival : 355, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 17]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 361 ##########
+Queue size[2] : Client[arrival : 355, patience time : 2, Operation : Consultation]-->Client[arrival : 360, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 16]Cashier[Remains : 2]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 362 ##########
+Queue size[1] : Client[arrival : 360, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 20]Cashier[Remains : 15]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 363 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 14]Cashier[Remains : 12]
+########### At time : 364 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 13]Cashier[Remains : 11]
+########### At time : 365 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 12]Cashier[Remains : 10]
+A new client arrives and joins the queue.
+########### At time : 366 ##########
+Queue size[1] : Client[arrival : 365, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 11]Cashier[Remains : 9]
+########### At time : 367 ##########
+Queue size[1] : Client[arrival : 365, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 10]Cashier[Remains : 8]
+########### At time : 368 ##########
+Queue size[1] : Client[arrival : 365, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 9]Cashier[Remains : 7]
+########### At time : 369 ##########
+Queue size[1] : Client[arrival : 365, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 8]Cashier[Remains : 6]
+########### At time : 370 ##########
+Queue size[1] : Client[arrival : 365, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 7]Cashier[Remains : 5]
+A new client arrives and joins the queue.
+########### At time : 371 ##########
+Queue size[2] : Client[arrival : 365, patience time : 2, Operation : Consultation]-->Client[arrival : 370, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 6]Cashier[Remains : 4]
+########### At time : 372 ##########
+Queue size[2] : Client[arrival : 365, patience time : 1, Operation : Consultation]-->Client[arrival : 370, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 5]Cashier[Remains : 3]
+A client leaves without being served.
+########### At time : 373 ##########
+Queue size[1] : Client[arrival : 370, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 4]Cashier[Remains : 2]
+########### At time : 374 ##########
+Queue size[1] : Client[arrival : 370, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 3]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 10 time units.
+########### At time : 375 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 2]Cashier[Remains : 10]
+A new client arrives and joins the queue.
+########### At time : 376 ##########
+Queue size[1] : Client[arrival : 375, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 1]Cashier[Remains : 9]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 377 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 11]Cashier[Remains : 8]
+########### At time : 378 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 10]Cashier[Remains : 7]
+########### At time : 379 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 9]Cashier[Remains : 6]
+########### At time : 380 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 8]Cashier[Remains : 5]
+A new client arrives and joins the queue.
+########### At time : 381 ##########
+Queue size[1] : Client[arrival : 380, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 7]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 382 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 6]Cashier[Remains : 3]
+########### At time : 383 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 5]Cashier[Remains : 2]
+########### At time : 384 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 4]Cashier[Remains : 1]
+A client leaves after service.
+########### At time : 385 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 3]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 386 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 2]Cashier[Remains : 17]
+########### At time : 387 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 1]Cashier[Remains : 16]
+A client leaves after service.
+########### At time : 388 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 0]Cashier[Remains : 15]
+########### At time : 389 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 0]Cashier[Remains : 14]
+########### At time : 390 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 0]Cashier[Remains : 13]
+A new client arrives and is served immediately.
+Start service for 13 time units.
+########### At time : 391 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 13]Cashier[Remains : 12]
+########### At time : 392 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 12]Cashier[Remains : 11]
+########### At time : 393 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 11]Cashier[Remains : 10]
+########### At time : 394 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 10]Cashier[Remains : 9]
+########### At time : 395 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 9]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 396 ##########
+Queue size[1] : Client[arrival : 395, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 8]Cashier[Remains : 7]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 397 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 7]Cashier[Remains : 6]
+########### At time : 398 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 6]Cashier[Remains : 5]
+########### At time : 399 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 5]Cashier[Remains : 4]
+########### At time : 400 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 4]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 401 ##########
+Queue size[1] : Client[arrival : 400, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 3]Cashier[Remains : 2]
+########### At time : 402 ##########
+Queue size[1] : Client[arrival : 400, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 2]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 403 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 1]Cashier[Remains : 15]
+A client leaves after service.
+########### At time : 404 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 0]Cashier[Remains : 14]
+########### At time : 405 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 0]Cashier[Remains : 13]
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 406 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 17]Cashier[Remains : 12]
+########### At time : 407 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 16]Cashier[Remains : 11]
+########### At time : 408 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 15]Cashier[Remains : 10]
+########### At time : 409 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 14]Cashier[Remains : 9]
+########### At time : 410 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 13]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 411 ##########
+Queue size[1] : Client[arrival : 410, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 12]Cashier[Remains : 7]
+########### At time : 412 ##########
+Queue size[1] : Client[arrival : 410, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 11]Cashier[Remains : 6]
+########### At time : 413 ##########
+Queue size[1] : Client[arrival : 410, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 10]Cashier[Remains : 5]
+A client leaves after service.
+Start service for 18 time units.
+########### At time : 414 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 9]Cashier[Remains : 4]
+########### At time : 415 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 8]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 416 ##########
+Queue size[1] : Client[arrival : 415, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 7]Cashier[Remains : 2]
+########### At time : 417 ##########
+Queue size[1] : Client[arrival : 415, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 6]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 14 time units.
+########### At time : 418 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 5]Cashier[Remains : 14]
+########### At time : 419 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 4]Cashier[Remains : 13]
+########### At time : 420 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 3]Cashier[Remains : 12]
+A new client arrives and joins the queue.
+########### At time : 421 ##########
+Queue size[1] : Client[arrival : 420, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 2]Cashier[Remains : 11]
+########### At time : 422 ##########
+Queue size[1] : Client[arrival : 420, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 1]Cashier[Remains : 10]
+A client leaves after service.
+Start service for 19 time units.
+########### At time : 423 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 19]Cashier[Remains : 9]
+########### At time : 424 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 18]Cashier[Remains : 8]
+########### At time : 425 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 17]Cashier[Remains : 7]
+A new client arrives and joins the queue.
+########### At time : 426 ##########
+Queue size[1] : Client[arrival : 425, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 16]Cashier[Remains : 6]
+########### At time : 427 ##########
+Queue size[1] : Client[arrival : 425, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 15]Cashier[Remains : 5]
+########### At time : 428 ##########
+Queue size[1] : Client[arrival : 425, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 14]Cashier[Remains : 4]
+########### At time : 429 ##########
+Queue size[1] : Client[arrival : 425, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 13]Cashier[Remains : 3]
+########### At time : 430 ##########
+Queue size[1] : Client[arrival : 425, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 12]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 431 ##########
+Queue size[2] : Client[arrival : 425, patience time : 2, Operation : Transfer]-->Client[arrival : 430, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 11]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 18 time units.
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 432 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 10]Cashier[Remains : 15]
+########### At time : 433 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 9]Cashier[Remains : 14]
+########### At time : 434 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 8]Cashier[Remains : 13]
+########### At time : 435 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 7]Cashier[Remains : 12]
+A new client arrives and joins the queue.
+########### At time : 436 ##########
+Queue size[1] : Client[arrival : 435, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 6]Cashier[Remains : 11]
+########### At time : 437 ##########
+Queue size[1] : Client[arrival : 435, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 5]Cashier[Remains : 10]
+########### At time : 438 ##########
+Queue size[1] : Client[arrival : 435, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 4]Cashier[Remains : 9]
+########### At time : 439 ##########
+Queue size[1] : Client[arrival : 435, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 3]Cashier[Remains : 8]
+########### At time : 440 ##########
+Queue size[1] : Client[arrival : 435, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 2]Cashier[Remains : 7]
+A new client arrives and joins the queue.
+########### At time : 441 ##########
+Queue size[2] : Client[arrival : 435, patience time : 2, Operation : Consultation]-->Client[arrival : 440, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 1]Cashier[Remains : 6]
+A client leaves after service.
+Start service for 16 time units.
+########### At time : 442 ##########
+Queue size[1] : Client[arrival : 440, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 16]Cashier[Remains : 5]
+########### At time : 443 ##########
+Queue size[1] : Client[arrival : 440, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 15]Cashier[Remains : 4]
+########### At time : 444 ##########
+Queue size[1] : Client[arrival : 440, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 14]Cashier[Remains : 3]
+########### At time : 445 ##########
+Queue size[1] : Client[arrival : 440, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 13]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 446 ##########
+Queue size[2] : Client[arrival : 440, patience time : 2, Operation : Consultation]-->Client[arrival : 445, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 12]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 447 ##########
+Queue size[1] : Client[arrival : 445, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 11]Cashier[Remains : 17]
+########### At time : 448 ##########
+Queue size[1] : Client[arrival : 445, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 10]Cashier[Remains : 16]
+########### At time : 449 ##########
+Queue size[1] : Client[arrival : 445, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 9]Cashier[Remains : 15]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 450 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 8]Cashier[Remains : 14]
+A new client arrives and joins the queue.
+########### At time : 451 ##########
+Queue size[1] : Client[arrival : 450, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 7]Cashier[Remains : 13]
+########### At time : 452 ##########
+Queue size[1] : Client[arrival : 450, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 6]Cashier[Remains : 12]
+########### At time : 453 ##########
+Queue size[1] : Client[arrival : 450, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 5]Cashier[Remains : 11]
+########### At time : 454 ##########
+Queue size[1] : Client[arrival : 450, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 4]Cashier[Remains : 10]
+########### At time : 455 ##########
+Queue size[1] : Client[arrival : 450, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 3]Cashier[Remains : 9]
+A new client arrives and joins the queue.
+########### At time : 456 ##########
+Queue size[2] : Client[arrival : 450, patience time : 2, Operation : Transfer]-->Client[arrival : 455, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 2]Cashier[Remains : 8]
+########### At time : 457 ##########
+Queue size[2] : Client[arrival : 450, patience time : 1, Operation : Transfer]-->Client[arrival : 455, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 1]Cashier[Remains : 7]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 458 ##########
+Queue size[1] : Client[arrival : 455, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 17]Cashier[Remains : 6]
+########### At time : 459 ##########
+Queue size[1] : Client[arrival : 455, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 16]Cashier[Remains : 5]
+########### At time : 460 ##########
+Queue size[1] : Client[arrival : 455, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 15]Cashier[Remains : 4]
+A new client arrives and joins the queue.
+########### At time : 461 ##########
+Queue size[2] : Client[arrival : 455, patience time : 2, Operation : Withdraw]-->Client[arrival : 460, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 14]Cashier[Remains : 3]
+A client leaves after service.
+Start service for 19 time units.
+########### At time : 462 ##########
+Queue size[1] : Client[arrival : 460, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 13]Cashier[Remains : 2]
+########### At time : 463 ##########
+Queue size[1] : Client[arrival : 460, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 12]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 464 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 11]Cashier[Remains : 12]
+########### At time : 465 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 10]Cashier[Remains : 11]
+A new client arrives and joins the queue.
+########### At time : 466 ##########
+Queue size[1] : Client[arrival : 465, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 9]Cashier[Remains : 10]
+########### At time : 467 ##########
+Queue size[1] : Client[arrival : 465, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 8]Cashier[Remains : 9]
+########### At time : 468 ##########
+Queue size[1] : Client[arrival : 465, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 7]Cashier[Remains : 8]
+########### At time : 469 ##########
+Queue size[1] : Client[arrival : 465, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 6]Cashier[Remains : 7]
+########### At time : 470 ##########
+Queue size[1] : Client[arrival : 465, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 5]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 471 ##########
+Queue size[2] : Client[arrival : 465, patience time : 2, Operation : Withdraw]-->Client[arrival : 470, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 4]Cashier[Remains : 5]
+########### At time : 472 ##########
+Queue size[2] : Client[arrival : 465, patience time : 1, Operation : Withdraw]-->Client[arrival : 470, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 3]Cashier[Remains : 4]
+########### At time : 473 ##########
+Queue size[2] : Client[arrival : 465, patience time : 0, Operation : Withdraw]-->Client[arrival : 470, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 2]Cashier[Remains : 3]
+########### At time : 474 ##########
+Queue size[2] : Client[arrival : 465, patience time : 0, Operation : Withdraw]-->Client[arrival : 470, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 1]Cashier[Remains : 2]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 475 ##########
+Queue size[1] : Client[arrival : 470, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 17]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 12 time units.
+A new client arrives and joins the queue.
+########### At time : 476 ##########
+Queue size[1] : Client[arrival : 475, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 16]Cashier[Remains : 12]
+########### At time : 477 ##########
+Queue size[1] : Client[arrival : 475, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 15]Cashier[Remains : 11]
+########### At time : 478 ##########
+Queue size[1] : Client[arrival : 475, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 14]Cashier[Remains : 10]
+########### At time : 479 ##########
+Queue size[1] : Client[arrival : 475, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 13]Cashier[Remains : 9]
+########### At time : 480 ##########
+Queue size[1] : Client[arrival : 475, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 12]Cashier[Remains : 8]
+A client leaves after service.
+Start service for 15 time units.
+A new client arrives and joins the queue.
+########### At time : 481 ##########
+Queue size[1] : Client[arrival : 480, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 11]Cashier[Remains : 7]
+########### At time : 482 ##########
+Queue size[1] : Client[arrival : 480, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 10]Cashier[Remains : 6]
+########### At time : 483 ##########
+Queue size[1] : Client[arrival : 480, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 9]Cashier[Remains : 5]
+########### At time : 484 ##########
+Queue size[1] : Client[arrival : 480, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 8]Cashier[Remains : 4]
+########### At time : 485 ##########
+Queue size[1] : Client[arrival : 480, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 7]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 486 ##########
+Queue size[2] : Client[arrival : 480, patience time : 2, Operation : Consultation]-->Client[arrival : 485, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 6]Cashier[Remains : 2]
+########### At time : 487 ##########
+Queue size[2] : Client[arrival : 480, patience time : 1, Operation : Consultation]-->Client[arrival : 485, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 5]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 488 ##########
+Queue size[1] : Client[arrival : 485, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 4]Cashier[Remains : 12]
+########### At time : 489 ##########
+Queue size[1] : Client[arrival : 485, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 3]Cashier[Remains : 11]
+########### At time : 490 ##########
+Queue size[1] : Client[arrival : 485, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 2]Cashier[Remains : 10]
+A new client arrives and joins the queue.
+########### At time : 491 ##########
+Queue size[2] : Client[arrival : 485, patience time : 2, Operation : Withdraw]-->Client[arrival : 490, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 1]Cashier[Remains : 9]
+A client leaves after service.
+Start service for 18 time units.
+########### At time : 492 ##########
+Queue size[1] : Client[arrival : 490, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 18]Cashier[Remains : 8]
+########### At time : 493 ##########
+Queue size[1] : Client[arrival : 490, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 17]Cashier[Remains : 7]
+########### At time : 494 ##########
+Queue size[1] : Client[arrival : 490, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 16]Cashier[Remains : 6]
+########### At time : 495 ##########
+Queue size[1] : Client[arrival : 490, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 15]Cashier[Remains : 5]
+A client leaves after service.
+Start service for 17 time units.
+A new client arrives and joins the queue.
+########### At time : 496 ##########
+Queue size[1] : Client[arrival : 495, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 14]Cashier[Remains : 4]
+########### At time : 497 ##########
+Queue size[1] : Client[arrival : 495, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 13]Cashier[Remains : 3]
+########### At time : 498 ##########
+Queue size[1] : Client[arrival : 495, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 12]Cashier[Remains : 2]
+########### At time : 499 ##########
+Queue size[1] : Client[arrival : 495, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 11]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 13 time units.
+########### At time : 500 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 10]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 501 ##########
+Queue size[1] : Client[arrival : 500, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 9]Cashier[Remains : 12]
+########### At time : 502 ##########
+Queue size[1] : Client[arrival : 500, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 8]Cashier[Remains : 11]
+########### At time : 503 ##########
+Queue size[1] : Client[arrival : 500, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 7]Cashier[Remains : 10]
+########### At time : 504 ##########
+Queue size[1] : Client[arrival : 500, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 6]Cashier[Remains : 9]
+########### At time : 505 ##########
+Queue size[1] : Client[arrival : 500, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 5]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 506 ##########
+Queue size[2] : Client[arrival : 500, patience time : 2, Operation : Withdraw]-->Client[arrival : 505, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 4]Cashier[Remains : 7]
+########### At time : 507 ##########
+Queue size[2] : Client[arrival : 500, patience time : 1, Operation : Withdraw]-->Client[arrival : 505, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 3]Cashier[Remains : 6]
+########### At time : 508 ##########
+Queue size[2] : Client[arrival : 500, patience time : 0, Operation : Withdraw]-->Client[arrival : 505, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 2]Cashier[Remains : 5]
+########### At time : 509 ##########
+Queue size[2] : Client[arrival : 500, patience time : 0, Operation : Withdraw]-->Client[arrival : 505, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 18 time units.
+########### At time : 510 ##########
+Queue size[1] : Client[arrival : 505, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 18]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 511 ##########
+Queue size[2] : Client[arrival : 505, patience time : 2, Operation : Withdraw]-->Client[arrival : 510, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 17]Cashier[Remains : 2]
+########### At time : 512 ##########
+Queue size[2] : Client[arrival : 505, patience time : 1, Operation : Withdraw]-->Client[arrival : 510, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 16]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 20 time units.
+A client leaves after service.
+Start service for 10 time units.
+########### At time : 513 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 20]Cashier[Remains : 15]Cashier[Remains : 10]
+########### At time : 514 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 14]Cashier[Remains : 9]
+########### At time : 515 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 13]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 516 ##########
+Queue size[1] : Client[arrival : 515, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 12]Cashier[Remains : 7]
+########### At time : 517 ##########
+Queue size[1] : Client[arrival : 515, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 11]Cashier[Remains : 6]
+########### At time : 518 ##########
+Queue size[1] : Client[arrival : 515, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 10]Cashier[Remains : 5]
+########### At time : 519 ##########
+Queue size[1] : Client[arrival : 515, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 9]Cashier[Remains : 4]
+########### At time : 520 ##########
+Queue size[1] : Client[arrival : 515, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 8]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 521 ##########
+Queue size[2] : Client[arrival : 515, patience time : 2, Operation : Transfer]-->Priority Client[arrival : 520, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 7]Cashier[Remains : 2]
+########### At time : 522 ##########
+Queue size[2] : Client[arrival : 515, patience time : 1, Operation : Transfer]-->Priority Client[arrival : 520, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 6]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 19 time units.
+########### At time : 523 ##########
+Queue size[1] : Client[arrival : 515, patience time : 0, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 5]Cashier[Remains : 19]
+########### At time : 524 ##########
+Queue size[1] : Client[arrival : 515, patience time : 0, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 4]Cashier[Remains : 18]
+########### At time : 525 ##########
+Queue size[1] : Client[arrival : 515, patience time : 0, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 3]Cashier[Remains : 17]
+A new client arrives and joins the queue.
+########### At time : 526 ##########
+Queue size[2] : Client[arrival : 515, patience time : 0, Operation : Transfer]-->Client[arrival : 525, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 2]Cashier[Remains : 16]
+########### At time : 527 ##########
+Queue size[2] : Client[arrival : 515, patience time : 0, Operation : Transfer]-->Client[arrival : 525, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 1]Cashier[Remains : 15]
+A client leaves after service.
+Start service for 18 time units.
+########### At time : 528 ##########
+Queue size[1] : Client[arrival : 525, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 18]Cashier[Remains : 14]
+########### At time : 529 ##########
+Queue size[1] : Client[arrival : 525, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 17]Cashier[Remains : 13]
+########### At time : 530 ##########
+Queue size[1] : Client[arrival : 525, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 16]Cashier[Remains : 12]
+A new client arrives and joins the queue.
+########### At time : 531 ##########
+Queue size[2] : Client[arrival : 525, patience time : 2, Operation : Consultation]-->Client[arrival : 530, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 15]Cashier[Remains : 11]
+########### At time : 532 ##########
+Queue size[2] : Client[arrival : 525, patience time : 1, Operation : Consultation]-->Client[arrival : 530, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 14]Cashier[Remains : 10]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 533 ##########
+Queue size[1] : Client[arrival : 530, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 13]Cashier[Remains : 9]
+########### At time : 534 ##########
+Queue size[1] : Client[arrival : 530, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 12]Cashier[Remains : 8]
+########### At time : 535 ##########
+Queue size[1] : Client[arrival : 530, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 11]Cashier[Remains : 7]
+A new client arrives and joins the queue.
+########### At time : 536 ##########
+Queue size[2] : Client[arrival : 530, patience time : 2, Operation : Transfer]-->Client[arrival : 535, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 10]Cashier[Remains : 6]
+########### At time : 537 ##########
+Queue size[2] : Client[arrival : 530, patience time : 1, Operation : Transfer]-->Client[arrival : 535, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 9]Cashier[Remains : 5]
+########### At time : 538 ##########
+Queue size[2] : Client[arrival : 530, patience time : 0, Operation : Transfer]-->Client[arrival : 535, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 8]Cashier[Remains : 4]
+########### At time : 539 ##########
+Queue size[2] : Client[arrival : 530, patience time : 0, Operation : Transfer]-->Client[arrival : 535, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 7]Cashier[Remains : 3]
+########### At time : 540 ##########
+Queue size[2] : Client[arrival : 530, patience time : 0, Operation : Transfer]-->Client[arrival : 535, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 6]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 541 ##########
+Queue size[3] : Client[arrival : 530, patience time : 0, Operation : Transfer]-->Client[arrival : 535, patience time : 2, Operation : Consultation]-->Client[arrival : 540, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 5]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 542 ##########
+Queue size[2] : Client[arrival : 535, patience time : 1, Operation : Consultation]-->Client[arrival : 540, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 4]Cashier[Remains : 20]
+A client leaves without being served.
+########### At time : 543 ##########
+Queue size[1] : Client[arrival : 540, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 3]Cashier[Remains : 19]
+########### At time : 544 ##########
+Queue size[1] : Client[arrival : 540, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 2]Cashier[Remains : 18]
+A client leaves after service.
+Start service for 18 time units.
+########### At time : 545 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 1]Cashier[Remains : 17]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 546 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 20]Cashier[Remains : 16]
+########### At time : 547 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 19]Cashier[Remains : 15]
+########### At time : 548 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 18]Cashier[Remains : 14]
+########### At time : 549 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 17]Cashier[Remains : 13]
+########### At time : 550 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 16]Cashier[Remains : 12]
+A new client arrives and joins the queue.
+########### At time : 551 ##########
+Queue size[1] : Client[arrival : 550, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 15]Cashier[Remains : 11]
+########### At time : 552 ##########
+Queue size[1] : Client[arrival : 550, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 14]Cashier[Remains : 10]
+########### At time : 553 ##########
+Queue size[1] : Client[arrival : 550, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 13]Cashier[Remains : 9]
+########### At time : 554 ##########
+Queue size[1] : Client[arrival : 550, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 12]Cashier[Remains : 8]
+########### At time : 555 ##########
+Queue size[1] : Client[arrival : 550, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 11]Cashier[Remains : 7]
+A new client arrives and joins the queue.
+########### At time : 556 ##########
+Queue size[2] : Client[arrival : 550, patience time : 2, Operation : Transfer]-->Client[arrival : 555, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 10]Cashier[Remains : 6]
+########### At time : 557 ##########
+Queue size[2] : Client[arrival : 550, patience time : 1, Operation : Transfer]-->Client[arrival : 555, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 9]Cashier[Remains : 5]
+########### At time : 558 ##########
+Queue size[2] : Client[arrival : 550, patience time : 0, Operation : Transfer]-->Client[arrival : 555, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 8]Cashier[Remains : 4]
+########### At time : 559 ##########
+Queue size[2] : Client[arrival : 550, patience time : 0, Operation : Transfer]-->Client[arrival : 555, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 7]Cashier[Remains : 3]
+########### At time : 560 ##########
+Queue size[2] : Client[arrival : 550, patience time : 0, Operation : Transfer]-->Client[arrival : 555, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 6]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 561 ##########
+Queue size[3] : Client[arrival : 550, patience time : 0, Operation : Transfer]-->Client[arrival : 555, patience time : 2, Operation : Transfer]-->Priority Client[arrival : 560, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 5]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 16 time units.
+########### At time : 562 ##########
+Queue size[2] : Client[arrival : 550, patience time : 0, Operation : Transfer]-->Client[arrival : 555, patience time : 1, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 4]Cashier[Remains : 16]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 563 ##########
+Queue size[1] : Client[arrival : 555, patience time : 0, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 3]Cashier[Remains : 15]
+########### At time : 564 ##########
+Queue size[1] : Client[arrival : 555, patience time : 0, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 2]Cashier[Remains : 14]
+########### At time : 565 ##########
+Queue size[1] : Client[arrival : 555, patience time : 0, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 1]Cashier[Remains : 13]
+A client leaves after service.
+Start service for 20 time units.
+A new client arrives and joins the queue.
+########### At time : 566 ##########
+Queue size[1] : Client[arrival : 565, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 20]Cashier[Remains : 12]
+########### At time : 567 ##########
+Queue size[1] : Client[arrival : 565, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 19]Cashier[Remains : 11]
+########### At time : 568 ##########
+Queue size[1] : Client[arrival : 565, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 18]Cashier[Remains : 10]
+########### At time : 569 ##########
+Queue size[1] : Client[arrival : 565, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 17]Cashier[Remains : 9]
+########### At time : 570 ##########
+Queue size[1] : Client[arrival : 565, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 16]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 571 ##########
+Queue size[2] : Client[arrival : 565, patience time : 2, Operation : Consultation]-->Client[arrival : 570, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 15]Cashier[Remains : 7]
+########### At time : 572 ##########
+Queue size[2] : Client[arrival : 565, patience time : 1, Operation : Consultation]-->Client[arrival : 570, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 14]Cashier[Remains : 6]
+A client leaves without being served.
+########### At time : 573 ##########
+Queue size[1] : Client[arrival : 570, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 13]Cashier[Remains : 5]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 574 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 12]Cashier[Remains : 4]
+########### At time : 575 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 11]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 576 ##########
+Queue size[1] : Client[arrival : 575, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 10]Cashier[Remains : 2]
+########### At time : 577 ##########
+Queue size[1] : Client[arrival : 575, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 9]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 578 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 8]Cashier[Remains : 15]
+########### At time : 579 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 7]Cashier[Remains : 14]
+########### At time : 580 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 6]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 581 ##########
+Queue size[1] : Priority Client[arrival : 580, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 5]Cashier[Remains : 12]
+########### At time : 582 ##########
+Queue size[1] : Priority Client[arrival : 580, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 4]Cashier[Remains : 11]
+########### At time : 583 ##########
+Queue size[1] : Priority Client[arrival : 580, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 3]Cashier[Remains : 10]
+########### At time : 584 ##########
+Queue size[1] : Priority Client[arrival : 580, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 2]Cashier[Remains : 9]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 585 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 1]Cashier[Remains : 8]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 586 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 10]Cashier[Remains : 7]
+########### At time : 587 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 9]Cashier[Remains : 6]
+########### At time : 588 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 8]Cashier[Remains : 5]
+########### At time : 589 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 7]Cashier[Remains : 4]
+########### At time : 590 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 6]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 591 ##########
+Queue size[1] : Client[arrival : 590, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 5]Cashier[Remains : 2]
+########### At time : 592 ##########
+Queue size[1] : Client[arrival : 590, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 4]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 10 time units.
+########### At time : 593 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 3]Cashier[Remains : 10]
+########### At time : 594 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 2]Cashier[Remains : 9]
+########### At time : 595 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 1]Cashier[Remains : 8]
+A client leaves after service.
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 596 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 20]Cashier[Remains : 0]Cashier[Remains : 7]
+########### At time : 597 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 0]Cashier[Remains : 6]
+########### At time : 598 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 0]Cashier[Remains : 5]
+########### At time : 599 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 0]Cashier[Remains : 4]
+########### At time : 600 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 0]Cashier[Remains : 3]
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 601 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 20]Cashier[Remains : 2]
+########### At time : 602 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 19]Cashier[Remains : 1]
+A client leaves after service.
+########### At time : 603 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 18]Cashier[Remains : 0]
+########### At time : 604 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 17]Cashier[Remains : 0]
+########### At time : 605 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 16]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 606 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 15]Cashier[Remains : 10]
+########### At time : 607 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 14]Cashier[Remains : 9]
+########### At time : 608 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 13]Cashier[Remains : 8]
+########### At time : 609 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 12]Cashier[Remains : 7]
+########### At time : 610 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 11]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 611 ##########
+Queue size[1] : Client[arrival : 610, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 10]Cashier[Remains : 5]
+########### At time : 612 ##########
+Queue size[1] : Client[arrival : 610, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 9]Cashier[Remains : 4]
+########### At time : 613 ##########
+Queue size[1] : Client[arrival : 610, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 8]Cashier[Remains : 3]
+########### At time : 614 ##########
+Queue size[1] : Client[arrival : 610, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 7]Cashier[Remains : 2]
+########### At time : 615 ##########
+Queue size[1] : Client[arrival : 610, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 6]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 11 time units.
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 11 time units.
+########### At time : 616 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 5]Cashier[Remains : 11]
+########### At time : 617 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 4]Cashier[Remains : 10]
+########### At time : 618 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 3]Cashier[Remains : 9]
+########### At time : 619 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 2]Cashier[Remains : 8]
+########### At time : 620 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 1]Cashier[Remains : 7]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 621 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 17]Cashier[Remains : 6]
+########### At time : 622 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 16]Cashier[Remains : 5]
+########### At time : 623 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 15]Cashier[Remains : 4]
+########### At time : 624 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 14]Cashier[Remains : 3]
+########### At time : 625 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 13]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 626 ##########
+Queue size[1] : Client[arrival : 625, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 12]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 15 time units.
+A client leaves after service.
+########### At time : 627 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 11]Cashier[Remains : 0]
+########### At time : 628 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 10]Cashier[Remains : 0]
+########### At time : 629 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 9]Cashier[Remains : 0]
+########### At time : 630 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 8]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 631 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 7]Cashier[Remains : 10]
+########### At time : 632 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 6]Cashier[Remains : 9]
+########### At time : 633 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 5]Cashier[Remains : 8]
+########### At time : 634 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 4]Cashier[Remains : 7]
+########### At time : 635 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 3]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 636 ##########
+Queue size[1] : Client[arrival : 635, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 2]Cashier[Remains : 5]
+########### At time : 637 ##########
+Queue size[1] : Client[arrival : 635, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 13 time units.
+########### At time : 638 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 13]Cashier[Remains : 3]
+########### At time : 639 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 12]Cashier[Remains : 2]
+########### At time : 640 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 11]Cashier[Remains : 1]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 19 time units.
+########### At time : 641 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 10]Cashier[Remains : 19]
+A client leaves after service.
+########### At time : 642 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 9]Cashier[Remains : 18]
+########### At time : 643 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 8]Cashier[Remains : 17]
+########### At time : 644 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 7]Cashier[Remains : 16]
+########### At time : 645 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 6]Cashier[Remains : 15]
+A new client arrives and is served immediately.
+Start service for 19 time units.
+########### At time : 646 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 5]Cashier[Remains : 14]
+########### At time : 647 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 4]Cashier[Remains : 13]
+########### At time : 648 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 3]Cashier[Remains : 12]
+########### At time : 649 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 2]Cashier[Remains : 11]
+########### At time : 650 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 1]Cashier[Remains : 10]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 651 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 17]Cashier[Remains : 9]
+########### At time : 652 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 16]Cashier[Remains : 8]
+########### At time : 653 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 15]Cashier[Remains : 7]
+########### At time : 654 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 14]Cashier[Remains : 6]
+########### At time : 655 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 13]Cashier[Remains : 5]
+A new client arrives and joins the queue.
+########### At time : 656 ##########
+Queue size[1] : Priority Client[arrival : 655, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 12]Cashier[Remains : 4]
+########### At time : 657 ##########
+Queue size[1] : Priority Client[arrival : 655, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 11]Cashier[Remains : 3]
+########### At time : 658 ##########
+Queue size[1] : Priority Client[arrival : 655, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 10]Cashier[Remains : 2]
+########### At time : 659 ##########
+Queue size[1] : Priority Client[arrival : 655, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 9]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 660 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 8]Cashier[Remains : 11]
+A new client arrives and joins the queue.
+########### At time : 661 ##########
+Queue size[1] : Client[arrival : 660, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 7]Cashier[Remains : 10]
+########### At time : 662 ##########
+Queue size[1] : Client[arrival : 660, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 6]Cashier[Remains : 9]
+########### At time : 663 ##########
+Queue size[1] : Client[arrival : 660, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 5]Cashier[Remains : 8]
+########### At time : 664 ##########
+Queue size[1] : Client[arrival : 660, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 4]Cashier[Remains : 7]
+A client leaves after service.
+Start service for 16 time units.
+########### At time : 665 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 3]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 666 ##########
+Queue size[1] : Priority Client[arrival : 665, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 2]Cashier[Remains : 5]
+########### At time : 667 ##########
+Queue size[1] : Priority Client[arrival : 665, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 668 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 20]Cashier[Remains : 3]
+########### At time : 669 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 19]Cashier[Remains : 2]
+########### At time : 670 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 18]Cashier[Remains : 1]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 671 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 17]Cashier[Remains : 17]
+########### At time : 672 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 16]Cashier[Remains : 16]
+########### At time : 673 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 15]Cashier[Remains : 15]
+########### At time : 674 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 14]Cashier[Remains : 14]
+########### At time : 675 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 13]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 676 ##########
+Queue size[1] : Client[arrival : 675, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 12]Cashier[Remains : 12]
+########### At time : 677 ##########
+Queue size[1] : Client[arrival : 675, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 11]Cashier[Remains : 11]
+########### At time : 678 ##########
+Queue size[1] : Client[arrival : 675, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 10]Cashier[Remains : 10]
+########### At time : 679 ##########
+Queue size[1] : Client[arrival : 675, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 9]Cashier[Remains : 9]
+########### At time : 680 ##########
+Queue size[1] : Client[arrival : 675, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 8]Cashier[Remains : 8]
+A client leaves after service.
+Start service for 14 time units.
+A new client arrives and joins the queue.
+########### At time : 681 ##########
+Queue size[1] : Client[arrival : 680, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 7]Cashier[Remains : 7]
+########### At time : 682 ##########
+Queue size[1] : Client[arrival : 680, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 6]Cashier[Remains : 6]
+########### At time : 683 ##########
+Queue size[1] : Client[arrival : 680, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 5]Cashier[Remains : 5]
+########### At time : 684 ##########
+Queue size[1] : Client[arrival : 680, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 4]Cashier[Remains : 4]
+########### At time : 685 ##########
+Queue size[1] : Client[arrival : 680, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 3]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 686 ##########
+Queue size[2] : Client[arrival : 680, patience time : 2, Operation : Withdraw]-->Client[arrival : 685, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 2]Cashier[Remains : 2]
+########### At time : 687 ##########
+Queue size[2] : Client[arrival : 680, patience time : 1, Operation : Withdraw]-->Client[arrival : 685, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 1]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 16 time units.
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 688 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 16]Cashier[Remains : 20]
+########### At time : 689 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 15]Cashier[Remains : 19]
+########### At time : 690 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 14]Cashier[Remains : 18]
+A new client arrives and joins the queue.
+########### At time : 691 ##########
+Queue size[1] : Client[arrival : 690, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 13]Cashier[Remains : 17]
+########### At time : 692 ##########
+Queue size[1] : Client[arrival : 690, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 12]Cashier[Remains : 16]
+########### At time : 693 ##########
+Queue size[1] : Client[arrival : 690, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 11]Cashier[Remains : 15]
+########### At time : 694 ##########
+Queue size[1] : Client[arrival : 690, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 10]Cashier[Remains : 14]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 695 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 9]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 696 ##########
+Queue size[1] : Client[arrival : 695, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 8]Cashier[Remains : 12]
+########### At time : 697 ##########
+Queue size[1] : Client[arrival : 695, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 7]Cashier[Remains : 11]
+########### At time : 698 ##########
+Queue size[1] : Client[arrival : 695, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 6]Cashier[Remains : 10]
+########### At time : 699 ##########
+Queue size[1] : Client[arrival : 695, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 5]Cashier[Remains : 9]
+########### At time : 700 ##########
+Queue size[1] : Client[arrival : 695, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 4]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 701 ##########
+Queue size[2] : Client[arrival : 695, patience time : 2, Operation : Withdraw]-->Client[arrival : 700, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 3]Cashier[Remains : 7]
+########### At time : 702 ##########
+Queue size[2] : Client[arrival : 695, patience time : 1, Operation : Withdraw]-->Client[arrival : 700, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 2]Cashier[Remains : 6]
+########### At time : 703 ##########
+Queue size[2] : Client[arrival : 695, patience time : 0, Operation : Withdraw]-->Client[arrival : 700, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 1]Cashier[Remains : 5]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 704 ##########
+Queue size[1] : Client[arrival : 700, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 20]Cashier[Remains : 4]
+########### At time : 705 ##########
+Queue size[1] : Client[arrival : 700, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 19]Cashier[Remains : 3]
+A client leaves after service.
+Start service for 19 time units.
+A new client arrives and joins the queue.
+########### At time : 706 ##########
+Queue size[1] : Priority Client[arrival : 705, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 18]Cashier[Remains : 2]
+########### At time : 707 ##########
+Queue size[1] : Priority Client[arrival : 705, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 17]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 708 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 16]Cashier[Remains : 20]
+########### At time : 709 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 15]Cashier[Remains : 19]
+########### At time : 710 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 14]Cashier[Remains : 18]
+A new client arrives and joins the queue.
+########### At time : 711 ##########
+Queue size[1] : Client[arrival : 710, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 13]Cashier[Remains : 17]
+########### At time : 712 ##########
+Queue size[1] : Client[arrival : 710, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 12]Cashier[Remains : 16]
+########### At time : 713 ##########
+Queue size[1] : Client[arrival : 710, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 11]Cashier[Remains : 15]
+########### At time : 714 ##########
+Queue size[1] : Client[arrival : 710, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 10]Cashier[Remains : 14]
+########### At time : 715 ##########
+Queue size[1] : Client[arrival : 710, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 9]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 716 ##########
+Queue size[2] : Client[arrival : 710, patience time : 2, Operation : Transfer]-->Priority Client[arrival : 715, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 8]Cashier[Remains : 12]
+########### At time : 717 ##########
+Queue size[2] : Client[arrival : 710, patience time : 1, Operation : Transfer]-->Priority Client[arrival : 715, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 7]Cashier[Remains : 11]
+########### At time : 718 ##########
+Queue size[2] : Client[arrival : 710, patience time : 0, Operation : Transfer]-->Priority Client[arrival : 715, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 6]Cashier[Remains : 10]
+########### At time : 719 ##########
+Queue size[2] : Client[arrival : 710, patience time : 0, Operation : Transfer]-->Priority Client[arrival : 715, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 5]Cashier[Remains : 9]
+########### At time : 720 ##########
+Queue size[2] : Client[arrival : 710, patience time : 0, Operation : Transfer]-->Priority Client[arrival : 715, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 4]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 721 ##########
+Queue size[3] : Client[arrival : 710, patience time : 0, Operation : Transfer]-->Priority Client[arrival : 715, patience time : 2, Operation : Withdraw]-->Client[arrival : 720, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 3]Cashier[Remains : 7]
+########### At time : 722 ##########
+Queue size[3] : Client[arrival : 710, patience time : 0, Operation : Transfer]-->Priority Client[arrival : 715, patience time : 1, Operation : Withdraw]-->Client[arrival : 720, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 2]Cashier[Remains : 6]
+########### At time : 723 ##########
+Queue size[3] : Client[arrival : 710, patience time : 0, Operation : Transfer]-->Priority Client[arrival : 715, patience time : 0, Operation : Withdraw]-->Client[arrival : 720, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 1]Cashier[Remains : 5]
+A client leaves after service.
+Start service for 16 time units.
+########### At time : 724 ##########
+Queue size[2] : Client[arrival : 710, patience time : 0, Operation : Transfer]-->Client[arrival : 720, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 16]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 725 ##########
+Queue size[1] : Client[arrival : 720, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 15]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 726 ##########
+Queue size[2] : Client[arrival : 720, patience time : 2, Operation : Transfer]-->Client[arrival : 725, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 14]Cashier[Remains : 2]
+########### At time : 727 ##########
+Queue size[2] : Client[arrival : 720, patience time : 1, Operation : Transfer]-->Client[arrival : 725, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 13]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 728 ##########
+Queue size[1] : Client[arrival : 725, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 12]Cashier[Remains : 15]
+########### At time : 729 ##########
+Queue size[1] : Client[arrival : 725, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 11]Cashier[Remains : 14]
+########### At time : 730 ##########
+Queue size[1] : Client[arrival : 725, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 10]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 731 ##########
+Queue size[2] : Client[arrival : 725, patience time : 2, Operation : Transfer]-->Client[arrival : 730, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 9]Cashier[Remains : 12]
+########### At time : 732 ##########
+Queue size[2] : Client[arrival : 725, patience time : 1, Operation : Transfer]-->Client[arrival : 730, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 8]Cashier[Remains : 11]
+########### At time : 733 ##########
+Queue size[2] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 7]Cashier[Remains : 10]
+########### At time : 734 ##########
+Queue size[2] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 6]Cashier[Remains : 9]
+########### At time : 735 ##########
+Queue size[2] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 5]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 736 ##########
+Queue size[3] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 2, Operation : Withdraw]-->Priority Client[arrival : 735, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 4]Cashier[Remains : 7]
+########### At time : 737 ##########
+Queue size[3] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 1, Operation : Withdraw]-->Priority Client[arrival : 735, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 3]Cashier[Remains : 6]
+########### At time : 738 ##########
+Queue size[3] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 0, Operation : Withdraw]-->Priority Client[arrival : 735, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 2]Cashier[Remains : 5]
+########### At time : 739 ##########
+Queue size[3] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 0, Operation : Withdraw]-->Priority Client[arrival : 735, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 740 ##########
+Queue size[2] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 0, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 12]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 741 ##########
+Queue size[3] : Client[arrival : 725, patience time : 0, Operation : Transfer]-->Client[arrival : 730, patience time : 0, Operation : Withdraw]-->Client[arrival : 740, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 11]Cashier[Remains : 2]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 742 ##########
+Queue size[2] : Client[arrival : 730, patience time : 0, Operation : Withdraw]-->Client[arrival : 740, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 10]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 743 ##########
+Queue size[1] : Client[arrival : 740, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 9]Cashier[Remains : 11]
+########### At time : 744 ##########
+Queue size[1] : Client[arrival : 740, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 8]Cashier[Remains : 10]
+########### At time : 745 ##########
+Queue size[1] : Client[arrival : 740, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 7]Cashier[Remains : 9]
+A new client arrives and joins the queue.
+########### At time : 746 ##########
+Queue size[2] : Client[arrival : 740, patience time : 2, Operation : Transfer]-->Client[arrival : 745, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 6]Cashier[Remains : 8]
+########### At time : 747 ##########
+Queue size[2] : Client[arrival : 740, patience time : 1, Operation : Transfer]-->Client[arrival : 745, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 5]Cashier[Remains : 7]
+########### At time : 748 ##########
+Queue size[2] : Client[arrival : 740, patience time : 0, Operation : Transfer]-->Client[arrival : 745, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 4]Cashier[Remains : 6]
+########### At time : 749 ##########
+Queue size[2] : Client[arrival : 740, patience time : 0, Operation : Transfer]-->Client[arrival : 745, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 3]Cashier[Remains : 5]
+########### At time : 750 ##########
+Queue size[2] : Client[arrival : 740, patience time : 0, Operation : Transfer]-->Client[arrival : 745, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 2]Cashier[Remains : 4]
+A new client arrives and joins the queue.
+########### At time : 751 ##########
+Queue size[3] : Client[arrival : 740, patience time : 0, Operation : Transfer]-->Client[arrival : 745, patience time : 2, Operation : Transfer]-->Client[arrival : 750, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 1]Cashier[Remains : 3]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 752 ##########
+Queue size[2] : Client[arrival : 745, patience time : 1, Operation : Transfer]-->Client[arrival : 750, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 17]Cashier[Remains : 2]
+########### At time : 753 ##########
+Queue size[2] : Client[arrival : 745, patience time : 0, Operation : Transfer]-->Client[arrival : 750, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 16]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 14 time units.
+A client leaves after service.
+Start service for 14 time units.
+########### At time : 754 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 15]Cashier[Remains : 14]
+########### At time : 755 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 14]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 756 ##########
+Queue size[1] : Client[arrival : 755, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 13]Cashier[Remains : 12]
+########### At time : 757 ##########
+Queue size[1] : Client[arrival : 755, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 12]Cashier[Remains : 11]
+########### At time : 758 ##########
+Queue size[1] : Client[arrival : 755, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 11]Cashier[Remains : 10]
+########### At time : 759 ##########
+Queue size[1] : Client[arrival : 755, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 10]Cashier[Remains : 9]
+########### At time : 760 ##########
+Queue size[1] : Client[arrival : 755, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 9]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 761 ##########
+Queue size[2] : Client[arrival : 755, patience time : 2, Operation : Consultation]-->Client[arrival : 760, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 8]Cashier[Remains : 7]
+########### At time : 762 ##########
+Queue size[2] : Client[arrival : 755, patience time : 1, Operation : Consultation]-->Client[arrival : 760, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 7]Cashier[Remains : 6]
+A client leaves without being served.
+########### At time : 763 ##########
+Queue size[1] : Client[arrival : 760, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 6]Cashier[Remains : 5]
+########### At time : 764 ##########
+Queue size[1] : Client[arrival : 760, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 5]Cashier[Remains : 4]
+########### At time : 765 ##########
+Queue size[1] : Client[arrival : 760, patience time : 3, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 4]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 766 ##########
+Queue size[2] : Client[arrival : 760, patience time : 2, Operation : Transfer]-->Client[arrival : 765, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 3]Cashier[Remains : 2]
+########### At time : 767 ##########
+Queue size[2] : Client[arrival : 760, patience time : 1, Operation : Transfer]-->Client[arrival : 765, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 2]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 12 time units.
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 768 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 1]Cashier[Remains : 20]
+A client leaves after service.
+########### At time : 769 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 0]Cashier[Remains : 19]
+########### At time : 770 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 0]Cashier[Remains : 18]
+A new client arrives and is served immediately.
+Start service for 14 time units.
+########### At time : 771 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 14]Cashier[Remains : 17]
+########### At time : 772 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 13]Cashier[Remains : 16]
+########### At time : 773 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 12]Cashier[Remains : 15]
+########### At time : 774 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 11]Cashier[Remains : 14]
+########### At time : 775 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 10]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 776 ##########
+Queue size[1] : Client[arrival : 775, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 9]Cashier[Remains : 12]
+########### At time : 777 ##########
+Queue size[1] : Client[arrival : 775, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 8]Cashier[Remains : 11]
+########### At time : 778 ##########
+Queue size[1] : Client[arrival : 775, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 7]Cashier[Remains : 10]
+########### At time : 779 ##########
+Queue size[1] : Client[arrival : 775, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 6]Cashier[Remains : 9]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 780 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 20]Cashier[Remains : 5]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 781 ##########
+Queue size[1] : Client[arrival : 780, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 4]Cashier[Remains : 7]
+########### At time : 782 ##########
+Queue size[1] : Client[arrival : 780, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 3]Cashier[Remains : 6]
+########### At time : 783 ##########
+Queue size[1] : Client[arrival : 780, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 2]Cashier[Remains : 5]
+########### At time : 784 ##########
+Queue size[1] : Client[arrival : 780, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 18 time units.
+########### At time : 785 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 18]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 786 ##########
+Queue size[1] : Client[arrival : 785, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 17]Cashier[Remains : 2]
+########### At time : 787 ##########
+Queue size[1] : Client[arrival : 785, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 16]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 788 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 15]Cashier[Remains : 12]
+########### At time : 789 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 14]Cashier[Remains : 11]
+########### At time : 790 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 13]Cashier[Remains : 10]
+A new client arrives and joins the queue.
+########### At time : 791 ##########
+Queue size[1] : Client[arrival : 790, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 12]Cashier[Remains : 9]
+########### At time : 792 ##########
+Queue size[1] : Client[arrival : 790, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 11]Cashier[Remains : 8]
+########### At time : 793 ##########
+Queue size[1] : Client[arrival : 790, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 10]Cashier[Remains : 7]
+########### At time : 794 ##########
+Queue size[1] : Client[arrival : 790, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 9]Cashier[Remains : 6]
+########### At time : 795 ##########
+Queue size[1] : Client[arrival : 790, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 8]Cashier[Remains : 5]
+A new client arrives and joins the queue.
+########### At time : 796 ##########
+Queue size[2] : Client[arrival : 790, patience time : 2, Operation : Consultation]-->Client[arrival : 795, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 7]Cashier[Remains : 4]
+########### At time : 797 ##########
+Queue size[2] : Client[arrival : 790, patience time : 1, Operation : Consultation]-->Client[arrival : 795, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 6]Cashier[Remains : 3]
+A client leaves without being served.
+########### At time : 798 ##########
+Queue size[1] : Client[arrival : 795, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 5]Cashier[Remains : 2]
+########### At time : 799 ##########
+Queue size[1] : Client[arrival : 795, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 4]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 14 time units.
+A client leaves after service.
+########### At time : 800 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 3]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 18 time units.
+########### At time : 801 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 2]Cashier[Remains : 18]
+########### At time : 802 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 1]Cashier[Remains : 17]
+A client leaves after service.
+########### At time : 803 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 0]Cashier[Remains : 16]
+########### At time : 804 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 0]Cashier[Remains : 15]
+########### At time : 805 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 0]Cashier[Remains : 14]
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 806 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 20]Cashier[Remains : 13]
+########### At time : 807 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 19]Cashier[Remains : 12]
+########### At time : 808 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 18]Cashier[Remains : 11]
+########### At time : 809 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 17]Cashier[Remains : 10]
+########### At time : 810 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 16]Cashier[Remains : 9]
+A new client arrives and joins the queue.
+########### At time : 811 ##########
+Queue size[1] : Client[arrival : 810, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 15]Cashier[Remains : 8]
+########### At time : 812 ##########
+Queue size[1] : Client[arrival : 810, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 14]Cashier[Remains : 7]
+########### At time : 813 ##########
+Queue size[1] : Client[arrival : 810, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 13]Cashier[Remains : 6]
+A client leaves after service.
+Start service for 13 time units.
+########### At time : 814 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 12]Cashier[Remains : 5]
+########### At time : 815 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 11]Cashier[Remains : 4]
+A new client arrives and joins the queue.
+########### At time : 816 ##########
+Queue size[1] : Client[arrival : 815, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 10]Cashier[Remains : 3]
+########### At time : 817 ##########
+Queue size[1] : Client[arrival : 815, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 9]Cashier[Remains : 2]
+########### At time : 818 ##########
+Queue size[1] : Client[arrival : 815, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 8]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 10 time units.
+########### At time : 819 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 7]Cashier[Remains : 10]
+########### At time : 820 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 6]Cashier[Remains : 9]
+A new client arrives and joins the queue.
+########### At time : 821 ##########
+Queue size[1] : Priority Client[arrival : 820, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 5]Cashier[Remains : 8]
+########### At time : 822 ##########
+Queue size[1] : Priority Client[arrival : 820, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 4]Cashier[Remains : 7]
+########### At time : 823 ##########
+Queue size[1] : Priority Client[arrival : 820, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 3]Cashier[Remains : 6]
+########### At time : 824 ##########
+Queue size[1] : Priority Client[arrival : 820, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 2]Cashier[Remains : 5]
+########### At time : 825 ##########
+Queue size[1] : Priority Client[arrival : 820, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 1]Cashier[Remains : 4]
+A client leaves after service.
+Start service for 14 time units.
+A new client arrives and joins the queue.
+########### At time : 826 ##########
+Queue size[1] : Client[arrival : 825, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 14]Cashier[Remains : 3]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 827 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 20]Cashier[Remains : 13]Cashier[Remains : 2]
+########### At time : 828 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 19]Cashier[Remains : 12]Cashier[Remains : 1]
+A client leaves after service.
+########### At time : 829 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 18]Cashier[Remains : 11]Cashier[Remains : 0]
+########### At time : 830 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 10]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 831 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 9]Cashier[Remains : 10]
+########### At time : 832 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 8]Cashier[Remains : 9]
+########### At time : 833 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 7]Cashier[Remains : 8]
+########### At time : 834 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 6]Cashier[Remains : 7]
+########### At time : 835 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 5]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 836 ##########
+Queue size[1] : Client[arrival : 835, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 4]Cashier[Remains : 5]
+########### At time : 837 ##########
+Queue size[1] : Client[arrival : 835, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 3]Cashier[Remains : 4]
+########### At time : 838 ##########
+Queue size[1] : Client[arrival : 835, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 2]Cashier[Remains : 3]
+########### At time : 839 ##########
+Queue size[1] : Client[arrival : 835, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 1]Cashier[Remains : 2]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 840 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 20]Cashier[Remains : 1]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 841 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 19]Cashier[Remains : 17]
+########### At time : 842 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 18]Cashier[Remains : 16]
+########### At time : 843 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 17]Cashier[Remains : 15]
+########### At time : 844 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 16]Cashier[Remains : 14]
+########### At time : 845 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 15]Cashier[Remains : 13]
+A new client arrives and joins the queue.
+########### At time : 846 ##########
+Queue size[1] : Client[arrival : 845, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 14]Cashier[Remains : 12]
+A client leaves after service.
+Start service for 10 time units.
+########### At time : 847 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 13]Cashier[Remains : 11]
+########### At time : 848 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 12]Cashier[Remains : 10]
+########### At time : 849 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 11]Cashier[Remains : 9]
+########### At time : 850 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 10]Cashier[Remains : 8]
+A new client arrives and joins the queue.
+########### At time : 851 ##########
+Queue size[1] : Client[arrival : 850, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 9]Cashier[Remains : 7]
+########### At time : 852 ##########
+Queue size[1] : Client[arrival : 850, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 8]Cashier[Remains : 6]
+########### At time : 853 ##########
+Queue size[1] : Client[arrival : 850, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 7]Cashier[Remains : 5]
+########### At time : 854 ##########
+Queue size[1] : Client[arrival : 850, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 6]Cashier[Remains : 4]
+########### At time : 855 ##########
+Queue size[1] : Client[arrival : 850, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 5]Cashier[Remains : 3]
+A new client arrives and joins the queue.
+########### At time : 856 ##########
+Queue size[2] : Client[arrival : 850, patience time : 2, Operation : Consultation]-->Client[arrival : 855, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 4]Cashier[Remains : 2]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 857 ##########
+Queue size[1] : Client[arrival : 855, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 3]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 18 time units.
+########### At time : 858 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 2]Cashier[Remains : 18]
+########### At time : 859 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 1]Cashier[Remains : 17]
+A client leaves after service.
+########### At time : 860 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 0]Cashier[Remains : 16]
+A new client arrives and is served immediately.
+Start service for 19 time units.
+########### At time : 861 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 19]Cashier[Remains : 15]
+########### At time : 862 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 18]Cashier[Remains : 14]
+########### At time : 863 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 17]Cashier[Remains : 13]
+########### At time : 864 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 16]Cashier[Remains : 12]
+########### At time : 865 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 15]Cashier[Remains : 11]
+A new client arrives and joins the queue.
+########### At time : 866 ##########
+Queue size[1] : Client[arrival : 865, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 14]Cashier[Remains : 10]
+########### At time : 867 ##########
+Queue size[1] : Client[arrival : 865, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 13]Cashier[Remains : 9]
+########### At time : 868 ##########
+Queue size[1] : Client[arrival : 865, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 12]Cashier[Remains : 8]
+########### At time : 869 ##########
+Queue size[1] : Client[arrival : 865, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 11]Cashier[Remains : 7]
+########### At time : 870 ##########
+Queue size[1] : Client[arrival : 865, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 10]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 871 ##########
+Queue size[2] : Client[arrival : 865, patience time : 2, Operation : Consultation]-->Priority Client[arrival : 870, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 9]Cashier[Remains : 5]
+A client leaves after service.
+Start service for 17 time units.
+########### At time : 872 ##########
+Queue size[1] : Client[arrival : 865, patience time : 1, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 17]Cashier[Remains : 8]Cashier[Remains : 4]
+A client leaves without being served.
+########### At time : 873 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 16]Cashier[Remains : 7]Cashier[Remains : 3]
+########### At time : 874 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 6]Cashier[Remains : 2]
+########### At time : 875 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 5]Cashier[Remains : 1]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 876 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 4]Cashier[Remains : 10]
+########### At time : 877 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 3]Cashier[Remains : 9]
+########### At time : 878 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 2]Cashier[Remains : 8]
+########### At time : 879 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 1]Cashier[Remains : 7]
+A client leaves after service.
+########### At time : 880 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 0]Cashier[Remains : 6]
+A new client arrives and is served immediately.
+Start service for 20 time units.
+########### At time : 881 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 20]Cashier[Remains : 5]
+########### At time : 882 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 19]Cashier[Remains : 4]
+########### At time : 883 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 18]Cashier[Remains : 3]
+########### At time : 884 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 17]Cashier[Remains : 2]
+########### At time : 885 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 16]Cashier[Remains : 1]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 15 time units.
+########### At time : 886 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 15]Cashier[Remains : 15]
+########### At time : 887 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 14]Cashier[Remains : 14]
+########### At time : 888 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 13]Cashier[Remains : 13]
+A client leaves after service.
+########### At time : 889 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 12]Cashier[Remains : 12]
+########### At time : 890 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 11]Cashier[Remains : 11]
+A new client arrives and is served immediately.
+Start service for 13 time units.
+########### At time : 891 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 10]Cashier[Remains : 10]
+########### At time : 892 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 9]Cashier[Remains : 9]
+########### At time : 893 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 8]Cashier[Remains : 8]
+########### At time : 894 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 7]Cashier[Remains : 7]
+########### At time : 895 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 6]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 896 ##########
+Queue size[1] : Client[arrival : 895, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 5]Cashier[Remains : 5]
+########### At time : 897 ##########
+Queue size[1] : Client[arrival : 895, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 4]Cashier[Remains : 4]
+########### At time : 898 ##########
+Queue size[1] : Client[arrival : 895, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 3]Cashier[Remains : 3]
+########### At time : 899 ##########
+Queue size[1] : Client[arrival : 895, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 2]Cashier[Remains : 2]
+########### At time : 900 ##########
+Queue size[1] : Client[arrival : 895, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 1]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 14 time units.
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 15 time units.
+########### At time : 901 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 14]Cashier[Remains : 15]
+########### At time : 902 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 13]Cashier[Remains : 14]
+########### At time : 903 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 12]Cashier[Remains : 13]
+A client leaves after service.
+########### At time : 904 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 11]Cashier[Remains : 12]
+########### At time : 905 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 10]Cashier[Remains : 11]
+A new client arrives and is served immediately.
+Start service for 15 time units.
+########### At time : 906 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 9]Cashier[Remains : 10]
+########### At time : 907 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 8]Cashier[Remains : 9]
+########### At time : 908 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 7]Cashier[Remains : 8]
+########### At time : 909 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 6]Cashier[Remains : 7]
+########### At time : 910 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 5]Cashier[Remains : 6]
+A new client arrives and joins the queue.
+########### At time : 911 ##########
+Queue size[1] : Client[arrival : 910, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 4]Cashier[Remains : 5]
+########### At time : 912 ##########
+Queue size[1] : Client[arrival : 910, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 3]Cashier[Remains : 4]
+########### At time : 913 ##########
+Queue size[1] : Client[arrival : 910, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 2]Cashier[Remains : 3]
+########### At time : 914 ##########
+Queue size[1] : Client[arrival : 910, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 1]Cashier[Remains : 2]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 915 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 20]Cashier[Remains : 1]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 16 time units.
+########### At time : 916 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 19]Cashier[Remains : 16]
+########### At time : 917 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 18]Cashier[Remains : 15]
+########### At time : 918 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 17]Cashier[Remains : 14]
+########### At time : 919 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 16]Cashier[Remains : 13]
+########### At time : 920 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 15]Cashier[Remains : 12]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 14 time units.
+########### At time : 921 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 14]Cashier[Remains : 11]
+########### At time : 922 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 13]Cashier[Remains : 10]
+########### At time : 923 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 12]Cashier[Remains : 9]
+########### At time : 924 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 11]Cashier[Remains : 8]
+########### At time : 925 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 10]Cashier[Remains : 7]
+A new client arrives and joins the queue.
+########### At time : 926 ##########
+Queue size[1] : Priority Client[arrival : 925, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 9]Cashier[Remains : 6]
+########### At time : 927 ##########
+Queue size[1] : Priority Client[arrival : 925, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 8]Cashier[Remains : 5]
+########### At time : 928 ##########
+Queue size[1] : Priority Client[arrival : 925, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 7]Cashier[Remains : 4]
+########### At time : 929 ##########
+Queue size[1] : Priority Client[arrival : 925, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 6]Cashier[Remains : 3]
+########### At time : 930 ##########
+Queue size[1] : Priority Client[arrival : 925, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 5]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 931 ##########
+Queue size[2] : Priority Client[arrival : 925, patience time : 2, Operation : Withdraw]-->Client[arrival : 930, patience time : 7, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 4]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 932 ##########
+Queue size[1] : Client[arrival : 930, patience time : 6, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 3]Cashier[Remains : 15]
+########### At time : 933 ##########
+Queue size[1] : Client[arrival : 930, patience time : 5, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 2]Cashier[Remains : 14]
+########### At time : 934 ##########
+Queue size[1] : Client[arrival : 930, patience time : 4, Operation : Transfer]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 1]Cashier[Remains : 13]
+A client leaves after service.
+Start service for 15 time units.
+A client leaves after service.
+########### At time : 935 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 0]Cashier[Remains : 12]
+A new client arrives and is served immediately.
+Start service for 17 time units.
+########### At time : 936 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 17]Cashier[Remains : 11]
+########### At time : 937 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 16]Cashier[Remains : 10]
+########### At time : 938 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 15]Cashier[Remains : 9]
+########### At time : 939 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 14]Cashier[Remains : 8]
+########### At time : 940 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 13]Cashier[Remains : 7]
+A new client arrives and joins the queue.
+########### At time : 941 ##########
+Queue size[1] : Client[arrival : 940, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 12]Cashier[Remains : 6]
+########### At time : 942 ##########
+Queue size[1] : Client[arrival : 940, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 11]Cashier[Remains : 5]
+########### At time : 943 ##########
+Queue size[1] : Client[arrival : 940, patience time : 5, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 10]Cashier[Remains : 4]
+########### At time : 944 ##########
+Queue size[1] : Client[arrival : 940, patience time : 4, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 9]Cashier[Remains : 3]
+########### At time : 945 ##########
+Queue size[1] : Client[arrival : 940, patience time : 3, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 8]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 946 ##########
+Queue size[2] : Client[arrival : 940, patience time : 2, Operation : Withdraw]-->Client[arrival : 945, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 7]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 20 time units.
+########### At time : 947 ##########
+Queue size[1] : Client[arrival : 945, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 6]Cashier[Remains : 20]
+########### At time : 948 ##########
+Queue size[1] : Client[arrival : 945, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 5]Cashier[Remains : 19]
+########### At time : 949 ##########
+Queue size[1] : Client[arrival : 945, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 4]Cashier[Remains : 18]
+A client leaves after service.
+Start service for 15 time units.
+########### At time : 950 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 15]Cashier[Remains : 3]Cashier[Remains : 17]
+A new client arrives and joins the queue.
+########### At time : 951 ##########
+Queue size[1] : Priority Client[arrival : 950, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 14]Cashier[Remains : 2]Cashier[Remains : 16]
+########### At time : 952 ##########
+Queue size[1] : Priority Client[arrival : 950, patience time : 6, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 13]Cashier[Remains : 1]Cashier[Remains : 15]
+A client leaves after service.
+Start service for 14 time units.
+########### At time : 953 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 14]Cashier[Remains : 14]
+########### At time : 954 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 13]Cashier[Remains : 13]
+########### At time : 955 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 12]Cashier[Remains : 12]
+A new client arrives and joins the queue.
+########### At time : 956 ##########
+Queue size[1] : Client[arrival : 955, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 11]Cashier[Remains : 11]
+########### At time : 957 ##########
+Queue size[1] : Client[arrival : 955, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 10]Cashier[Remains : 10]
+########### At time : 958 ##########
+Queue size[1] : Client[arrival : 955, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 9]Cashier[Remains : 9]
+########### At time : 959 ##########
+Queue size[1] : Client[arrival : 955, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 8]Cashier[Remains : 8]
+########### At time : 960 ##########
+Queue size[1] : Client[arrival : 955, patience time : 3, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 7]Cashier[Remains : 7]
+A new client arrives and joins the queue.
+########### At time : 961 ##########
+Queue size[2] : Client[arrival : 955, patience time : 2, Operation : Consultation]-->Client[arrival : 960, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 6]Cashier[Remains : 6]
+########### At time : 962 ##########
+Queue size[2] : Client[arrival : 955, patience time : 1, Operation : Consultation]-->Client[arrival : 960, patience time : 6, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 5]Cashier[Remains : 5]
+A client leaves without being served.
+########### At time : 963 ##########
+Queue size[1] : Client[arrival : 960, patience time : 5, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 4]Cashier[Remains : 4]
+########### At time : 964 ##########
+Queue size[1] : Client[arrival : 960, patience time : 4, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 3]Cashier[Remains : 3]
+A client leaves after service.
+Start service for 12 time units.
+########### At time : 965 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 12]Cashier[Remains : 2]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 966 ##########
+Queue size[1] : Priority Client[arrival : 965, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 1]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 13 time units.
+A client leaves after service.
+########### At time : 967 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 13]Cashier[Remains : 0]
+########### At time : 968 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 12]Cashier[Remains : 0]
+########### At time : 969 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 11]Cashier[Remains : 0]
+########### At time : 970 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 10]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 13 time units.
+########### At time : 971 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 9]Cashier[Remains : 13]
+########### At time : 972 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 8]Cashier[Remains : 12]
+########### At time : 973 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 7]Cashier[Remains : 11]
+########### At time : 974 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 6]Cashier[Remains : 10]
+########### At time : 975 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 5]Cashier[Remains : 9]
+A new client arrives and joins the queue.
+########### At time : 976 ##########
+Queue size[1] : Client[arrival : 975, patience time : 7, Operation : Withdraw]-->
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 4]Cashier[Remains : 8]
+A client leaves after service.
+Start service for 11 time units.
+########### At time : 977 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 11]Cashier[Remains : 3]Cashier[Remains : 7]
+########### At time : 978 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 2]Cashier[Remains : 6]
+########### At time : 979 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 1]Cashier[Remains : 5]
+A client leaves after service.
+########### At time : 980 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 0]Cashier[Remains : 4]
+A new client arrives and is served immediately.
+Start service for 19 time units.
+########### At time : 981 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 19]Cashier[Remains : 3]
+########### At time : 982 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 18]Cashier[Remains : 2]
+########### At time : 983 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 17]Cashier[Remains : 1]
+A client leaves after service.
+########### At time : 984 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 16]Cashier[Remains : 0]
+########### At time : 985 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 15]Cashier[Remains : 0]
+A new client arrives and is served immediately.
+Start service for 11 time units.
+########### At time : 986 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 14]Cashier[Remains : 11]
+########### At time : 987 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 13]Cashier[Remains : 10]
+A client leaves after service.
+########### At time : 988 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 12]Cashier[Remains : 9]
+########### At time : 989 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 11]Cashier[Remains : 8]
+########### At time : 990 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 0]Cashier[Remains : 10]Cashier[Remains : 7]
+A new client arrives and is served immediately.
+Start service for 10 time units.
+########### At time : 991 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 10]Cashier[Remains : 9]Cashier[Remains : 6]
+########### At time : 992 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 9]Cashier[Remains : 8]Cashier[Remains : 5]
+########### At time : 993 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 8]Cashier[Remains : 7]Cashier[Remains : 4]
+########### At time : 994 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 7]Cashier[Remains : 6]Cashier[Remains : 3]
+########### At time : 995 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 6]Cashier[Remains : 5]Cashier[Remains : 2]
+A new client arrives and joins the queue.
+########### At time : 996 ##########
+Queue size[1] : Client[arrival : 995, patience time : 7, Operation : Consultation]-->
+Cashiers : Cashier[Remains : 5]Cashier[Remains : 4]Cashier[Remains : 1]
+A client leaves after service.
+Start service for 19 time units.
+########### At time : 997 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 4]Cashier[Remains : 3]Cashier[Remains : 19]
+########### At time : 998 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 3]Cashier[Remains : 2]Cashier[Remains : 18]
+########### At time : 999 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 2]Cashier[Remains : 1]Cashier[Remains : 17]
+A client leaves after service.
+########### At time : 1000 ##########
+Queue size[0] : 
+Cashiers : Cashier[Remains : 1]Cashier[Remains : 0]Cashier[Remains : 16]
+A client leaves after service.
+A new client arrives and is served immediately.
+Start service for 16 time units.
+########## Simulation results : #####################
+Simulation Duration : 1000
+Served client count : 192
+Average client waiting time : 2.98438 
+Average client service time : 15.0677 
+Cashier occupation rate : 96.4702 % 
+Non-Served client count : 7
+Client satisfaction rate : 96.4824 %

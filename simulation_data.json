@@ -1,0 +1,106 @@
+{
+  "title": "Bank Simulation Analysis",
+  "simulations": [
+    {
+      "id": 1,
+      "timestamp": "2025-09-09 13:05:59",
+      "duration": 1001,
+      "cashier_count": 2,
+      "total_clients": 195,
+      "served_clients": 136,
+      "non_served_clients": 59,
+      "average_waiting_time": 14.948529411764707,
+      "average_service_time": 14.602941176470589,
+      "cashier_occupation_rate": 99.65034965034964,
+      "client_satisfaction_rate": 69.74358974358974
+    },
+    {
+      "id": 2,
+      "timestamp": "2025-09-09 13:05:59",
+      "duration": 1001,
+      "cashier_count": 3,
+      "total_clients": 198,
+      "served_clients": 195,
+      "non_served_clients": 3,
+      "average_waiting_time": 2.635897435897436,
+      "average_service_time": 14.717948717948717,
+      "cashier_occupation_rate": 95.90409590409591,
+      "client_satisfaction_rate": 98.48484848484848
+    },
+    {
+      "id": 3,
+      "timestamp": "2025-09-09 13:06:00",
+      "duration": 1001,
+      "cashier_count": 4,
+      "total_clients": 197,
+      "served_clients": 197,
+      "non_served_clients": 0,
+      "average_waiting_time": 0.0,
+      "average_service_time": 15.48223350253807,
+      "cashier_occupation_rate": 76.92307692307693,
+      "client_satisfaction_rate": 100.0
+    },
+    {
+      "id": 4,
+      "timestamp": "2025-09-09 13:06:01",
+      "duration": 2001,
+      "cashier_count": 3,
+      "total_clients": 496,
+      "served_clients": 396,
+      "non_served_clients": 100,
+      "average_waiting_time": 10.29040404040404,
+      "average_service_time": 15.06060606060606,
+      "cashier_occupation_rate": 99.75012493753124,
+      "client_satisfaction_rate": 79.83870967741935
+    },
+    {
+      "id": 5,
+      "timestamp": "2025-09-09 13:06:02",
+      "duration": 2001,
+      "cashier_count": 3,
+      "total_clients": 332,
+      "served_clients": 332,
+      "non_served_clients": 0,
+      "average_waiting_time": 0.24397590361445784,
+      "average_service_time": 14.957831325301205,
+      "cashier_occupation_rate": 82.89188738963851,
+      "client_satisfaction_rate": 100.0
+    }
+  ],
+  "charts": {
+    "waiting_times": [
+      14.948529411764707,
+      2.635897435897436,
+      0.0,
+      10.29040404040404,
+      0.24397590361445784
+    ],
+    "occupation_rates": [
+      99.65034965034964,
+      95.90409590409591,
+      76.92307692307693,
+      99.75012493753124,
+      82.89188738963851
+    ],
+    "satisfaction_rates": [
+      69.74358974358974,
+      98.48484848484848,
+      100.0,
+      79.83870967741935,
+      100.0
+    ],
+    "served_clients": [
+      136,
+      195,
+      197,
+      396,
+      332
+    ]
+  },
+  "summary": {
+    "total_simulations": 5,
+    "avg_satisfaction": 89.61342958117152,
+    "avg_waiting_time": 5.623761358336128,
+    "avg_occupation": 91.02390696093845
+  }
+}
